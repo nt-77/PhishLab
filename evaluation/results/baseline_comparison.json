@@ -1,0 +1,126 @@
+{
+    "dataset_size": 200,
+    "baseline": {
+        "approach": "No validation: accept every exercise",
+        "accepted_exercises": 200,
+        "flagged_exercises": 0,
+        "metrics": {
+            "evaluated_exercises": 200,
+            "overall": {
+                "true_positives": 0,
+                "false_positives": 0,
+                "false_negatives": 120,
+                "precision": 0,
+                "recall": 0.0,
+                "f1_score": 0
+            },
+            "false_rejection_rate": 0.0,
+            "false_rejections": 0,
+            "valid_exercises": 100,
+            "by_category": {
+                "unsupported_label": {
+                    "true_positives": 0,
+                    "false_positives": 0,
+                    "false_negatives": 20,
+                    "precision": 0,
+                    "recall": 0.0,
+                    "f1_score": 0
+                },
+                "ambiguous_scenario": {
+                    "true_positives": 0,
+                    "false_positives": 0,
+                    "false_negatives": 20,
+                    "precision": 0,
+                    "recall": 0.0,
+                    "f1_score": 0
+                },
+                "missing_evidence": {
+                    "true_positives": 0,
+                    "false_positives": 0,
+                    "false_negatives": 20,
+                    "precision": 0,
+                    "recall": 0.0,
+                    "f1_score": 0
+                },
+                "contradictory_explanation": {
+                    "true_positives": 0,
+                    "false_positives": 0,
+                    "false_negatives": 40,
+                    "precision": 0,
+                    "recall": 0.0,
+                    "f1_score": 0
+                },
+                "objective_mismatch": {
+                    "true_positives": 0,
+                    "false_positives": 0,
+                    "false_negatives": 20,
+                    "precision": 0,
+                    "recall": 0.0,
+                    "f1_score": 0
+                }
+            }
+        }
+    },
+    "phishlab": {
+        "approach": "Rule-based validation + LLM-as-a-Judge",
+        "accepted_exercises": 100,
+        "flagged_exercises": 100,
+        "incomplete_exercises": 0,
+        "metrics": {
+            "evaluated_exercises": 200,
+            "overall": {
+                "true_positives": 115,
+                "false_positives": 47,
+                "false_negatives": 5,
+                "precision": 0.71,
+                "recall": 0.958,
+                "f1_score": 0.816
+            },
+            "false_rejection_rate": 0.0,
+            "false_rejections": 0,
+            "valid_exercises": 100,
+            "by_category": {
+                "unsupported_label": {
+                    "true_positives": 20,
+                    "false_positives": 26,
+                    "false_negatives": 0,
+                    "precision": 0.435,
+                    "recall": 1.0,
+                    "f1_score": 0.606
+                },
+                "ambiguous_scenario": {
+                    "true_positives": 20,
+                    "false_positives": 0,
+                    "false_negatives": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1_score": 1.0
+                },
+                "missing_evidence": {
+                    "true_positives": 20,
+                    "false_positives": 0,
+                    "false_negatives": 0,
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1_score": 1.0
+                },
+                "contradictory_explanation": {
+                    "true_positives": 35,
+                    "false_positives": 16,
+                    "false_negatives": 5,
+                    "precision": 0.686,
+                    "recall": 0.875,
+                    "f1_score": 0.769
+                },
+                "objective_mismatch": {
+                    "true_positives": 20,
+                    "false_positives": 5,
+                    "false_negatives": 0,
+                    "precision": 0.8,
+                    "recall": 1.0,
+                    "f1_score": 0.889
+                }
+            }
+        }
+    }
+}
