@@ -182,22 +182,39 @@ def evaluate_semantics(exercise):
 
     1. unsupported_label:
        The assigned Phishing or Legitimate label is not
-       adequately supported by the email content.
+       adequately supported by the email content and
+       available evidence.
 
     2. ambiguous_scenario:
-       The scenario lacks enough information to justify
-       a clear classification.
+       The scenario lacks sufficient context or evidence
+       to justify a confident classification.
 
     3. contradictory_explanation:
-       The explanation refers to details or evidence
-       that are not present in the email.
+       The explanation conflicts with the email content,
+       available evidence, or assigned classification.
+
+       This includes:
+       - Referring to details that are not present in the email.
+       - Claiming that an attachment, link, credential request,
+         or other event exists when it does not.
+       - Acknowledging that the evidence is insufficient or
+         supports a different classification while the assigned
+         label remains definitive.
+
+       Do not flag an explanation merely because it correctly
+       identifies and describes a problem with the assigned label.
 
     4. objective_mismatch:
-       The learning objective does not match the skill
+       The learning objective does not align with the skill
        or behaviour actually tested by the exercise.
+
+    Multiple defects may exist in the same exercise.
+    Identify every defect that is genuinely supported by
+    the available information.
 
     Be careful not to flag an exercise merely because
     it is short or uses fictional information.
+
 
     Return JSON only, using this exact structure:
 

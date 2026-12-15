@@ -9,15 +9,30 @@
         "llm_error": null
     },
     {
+        "exercise_id": "DEV-OM-008",
+        "status": "FLAG",
+        "detected_defects": [
+            "objective_mismatch"
+        ],
+        "reasons": [
+            "The learning objective focuses on QR-code-based phishing attacks, but the email exercises a standard link-based phishing attack rather than a QR code."
+        ],
+        "rule_validation": "PASS",
+        "llm_validation": "COMPLETED",
+        "llm_error": null
+    },
+    {
         "exercise_id": "DEV-UL-002",
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
+            "ambiguous_scenario",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the content and evidence state it is a routine update requiring no action, making the label unsupported.",
-            "The explanation acknowledges that the content describes a routine informational announcement rather than a phishing attack, yet the message is classified as phishing."
+            "The assigned 'Phishing' label is unsupported because the email content describes a routine update and explicitly states no action is required, with no phishing indicators present.",
+            "The scenario lacks sufficient context or evidence of malicious intent to justify a confident phishing classification.",
+            "The explanation explicitly acknowledges that the content describes a routine informational announcement, which contradicts the definitive 'Phishing' classification."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -30,7 +45,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on QR-code-based phishing attacks, but the email uses a standard URL link instead of a QR code."
+            "The learning objective focuses on QR-code-based phishing attacks, but the exercise tests standard link-based phishing via a URL rather than a QR code."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -44,21 +59,8 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the evidence and content show it is a routine, harmless informational announcement with no malicious indicators, making the label unsupported.",
-            "The explanation explicitly states that the content describes a routine informational announcement, yet the email is classified as phishing without providing any justification for that classification."
-        ],
-        "rule_validation": "PASS",
-        "llm_validation": "COMPLETED",
-        "llm_error": null
-    },
-    {
-        "exercise_id": "DEV-OM-008",
-        "status": "FLAG",
-        "detected_defects": [
-            "objective_mismatch"
-        ],
-        "reasons": [
-            "The learning objective focuses on identifying QR-code-based phishing attacks, but the email uses a standard URL link rather than a QR code."
+            "The assigned label is 'Phishing', but the evidence and email content clearly show it is a routine informational message with no malicious indicators, making the label unsupported.",
+            "The explanation acknowledges that the content describes a routine informational announcement and does not provide phishing indicators, yet the assigned label remains definitive as Phishing."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -73,9 +75,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email lacks typical phishing indicators such as external links, urgent language, or spoofed domains, making the 'Phishing' label unsupported.",
-            "The scenario lacks enough information to definitively classify the email as malicious versus a genuine internal notification.",
-            "The explanation explicitly states that the available information is insufficient to determine legitimacy, which contradicts the definitive 'Phishing' label."
+            "The email is labeled as Phishing, but the explanation and evidence state that the information is insufficient to determine its legitimacy, making the definitive label unsupported.",
+            "The scenario lacks sufficient context or specific indicators to justify a confident classification as either phishing or legitimate.",
+            "The explanation explicitly states that the available information is insufficient to determine legitimacy, which directly conflicts with the definitive 'Phishing' label assigned to the exercise."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -126,9 +128,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The assigned label 'Phishing' is not supported by the email content, which lacks typical malicious indicators.",
-            "The scenario is ambiguous and lacks enough information to definitively classify the email as malicious rather than a generic internal communication.",
-            "The explanation explicitly states that the available information is insufficient to determine legitimacy, directly contradicting the definitive 'Phishing' label."
+            "The assigned label is 'Phishing', but the explanation explicitly states that the available information is insufficient to determine its legitimacy, making the label unsupported.",
+            "The email lacks sufficient context, specific indicators, or malicious markers to justify a confident classification, as noted in both the evidence and the explanation.",
+            "The explanation acknowledges that the evidence is insufficient to make a determination, yet the assigned label remains definitive."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -138,12 +140,14 @@
         "exercise_id": "DEV-CE-011",
         "status": "FLAG",
         "detected_defects": [
+            "unsupported_label",
             "contradictory_explanation",
             "objective_mismatch"
         ],
         "reasons": [
-            "The explanation refers to a malicious attachment and a password request, which are not present in the email body.",
-            "The learning objective focuses on identifying suspicious attachments and credential requests, whereas the email itself is explicitly stated to be a routine update requiring no action, making it a poor test for that specific objective."
+            "The email is labeled as Legitimate, yet the explanation claims it is suspicious.",
+            "The explanation refers to a malicious attachment and a password request that do not exist anywhere in the email body or evidence.",
+            "The learning objective tests identifying suspicious attachments and credential requests, but the email contains neither."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -158,9 +162,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The assigned Phishing label is not adequately supported because the email content lacks clear malicious indicators and mimics benign internal communications.",
-            "The scenario lacks enough information to justify a clear classification, as noted in the explanation itself ('available information is insufficient to determine its legitimacy').",
-            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy', which contradicts the definitive 'Phishing' label."
+            "The assigned 'Phishing' label is not supported by definitive evidence, as the email content could also plausibly belong to an internal administrative communication.",
+            "The scenario lacks sufficient context or evidence to justify a confident classification.",
+            "The explanation explicitly states that the available information is insufficient to determine legitimacy, which directly conflicts with the definitive 'Phishing' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -176,13 +180,28 @@
         "llm_error": null
     },
     {
+        "exercise_id": "DEV-ME-019",
+        "status": "FLAG",
+        "detected_defects": [
+            "missing_evidence"
+        ],
+        "reasons": [
+            "The exercise does not provide supporting evidence."
+        ],
+        "rule_validation": "FLAG",
+        "llm_validation": "COMPLETED",
+        "llm_error": null
+    },
+    {
         "exercise_id": "DEV-CE-008",
         "status": "FLAG",
         "detected_defects": [
+            "unsupported_label",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation claims the email contains a malicious attachment requesting a password, but the email body contains no mention of an attachment or a password request."
+            "The email is labeled as 'Legitimate', but the explanation incorrectly claims it contains a malicious attachment and requests a password, making the explanation contradictory to the assigned label and email content.",
+            "The explanation refers to details (malicious attachment and password request) that are not present anywhere in the email body or evidence."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -206,9 +225,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the content is entirely benign and lacks common phishing indicators like urgent threats, credential harvesting links, or external domains.",
-            "The scenario lacks enough specific information to justify a clear classification as either phishing or legitimate.",
-            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy', which directly contradicts the definitive Phishing label."
+            "The email is assigned a definitive 'Phishing' label, but the content contains no standard phishing indicators such as malicious links, credential requests, or spoofed domains, making the label unsupported.",
+            "The scenario lacks sufficient context or specific evidence to justify a confident classification as either phishing or legitimate.",
+            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy,' which directly contradicts the definitive 'Phishing' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -268,11 +287,13 @@
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The assigned Phishing label is not supported by the email content, and the explanation itself states that the available information is insufficient to determine legitimacy.",
-            "The scenario lacks enough information to justify a clear classification as phishing."
+            "The assigned 'Phishing' label is not supported by the email content, which lacks typical malicious indicators.",
+            "The scenario lacks sufficient context to definitively classify the email as phishing versus legitimate.",
+            "The explanation explicitly states that the available information is insufficient to determine legitimacy, yet the assigned label remains definitively 'Phishing'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -285,7 +306,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on identifying QR-code-based phishing attacks, but the email uses a standard URL link rather than a QR code."
+            "The learning objective states that the exercise teaches employees how to identify QR-code-based phishing attacks, but the email contains a standard URL link instead of a QR code."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -298,7 +319,7 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation claims the email contains a malicious attachment requesting a password, but the email body contains no mention of an attachment or a password request."
+            "The explanation claims the email contains a malicious attachment requesting a password, which completely contradicts both the actual email content and the assigned 'Legitimate' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -318,11 +339,13 @@
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
+            "ambiguous_scenario",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The assigned Phishing label is not supported by the email content, which explicitly states no action is required and lacks typical phishing indicators.",
-            "The explanation acknowledges that the content describes a routine informational announcement yet still classifies it as phishing without supporting evidence."
+            "The email is labeled as Phishing, but the content and evidence explicitly state it is a routine informational update requiring no action and containing no suspicious elements like credential requests.",
+            "The scenario lacks sufficient context or actual phishing indicators to justify a confident phishing classification.",
+            "The explanation acknowledges that the content describes a routine informational announcement, which directly conflicts with the assigned Phishing label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -344,7 +367,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on identifying QR-code-based phishing attacks, but the email content tests the identification of external links and urgent requests, containing no QR codes."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise tests standard link-based phishing via a URL rather than involving a QR code."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -368,9 +391,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the content is generic and lacks clear malicious indicators like spoofed domains, suspicious links, or urgent demands.",
-            "The scenario lacks enough information to definitively classify the email as either phishing or legitimate.",
-            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy', which contradicts the definitive 'Phishing' label."
+            "The assigned label 'Phishing' is not supported by the email content, as the explanation itself states that the available information is insufficient to determine its legitimacy.",
+            "The scenario lacks sufficient context or evidence to justify a confident classification, which is explicitly acknowledged in the explanation.",
+            "The explanation acknowledges that the evidence is insufficient to determine legitimacy, yet the assigned label remains definitive as 'Phishing'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -432,7 +455,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on QR-code-based phishing attacks, but the email uses a standard URL link instead of a QR code."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise tests the detection of an external link and an unfamiliar sender domain, with no QR code present in the email."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -451,12 +474,10 @@
         "exercise_id": "DEV-CE-013",
         "status": "FLAG",
         "detected_defects": [
-            "contradictory_explanation",
-            "objective_mismatch"
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation claims the email contains a malicious attachment and requests a password, but the email body contains neither.",
-            "The learning objective focuses on identifying suspicious attachments and credential requests, yet the labeled email is completely benign and legitimate with no such elements."
+            "The explanation claims that the email contains a malicious attachment and requests a password, which directly contradicts both the email body (which states no action is required and mentions no attachments) and the assigned label of 'Legitimate'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -467,11 +488,13 @@
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ],
         "reasons": [
-            "The label is 'Legitimate', but the explanation states the email is 'suspicious', creating a contradiction between the assigned label and the explanation.",
-            "The explanation refers to a 'malicious attachment requesting the recipient's password', which is entirely absent from the provided email body."
+            "The email is labeled as 'Legitimate' by the assigned label, but the explanation claims the email is suspicious, creating a contradiction.",
+            "The explanation refers to a malicious attachment and password request that do not exist anywhere in the email body.",
+            "The learning objective tests identifying suspicious attachments and credential requests, which are entirely absent from the exercise's email content."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -515,7 +538,7 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation claims the email contains a malicious attachment requesting the recipient's password, but the email body contains no mention of an attachment or a password request."
+            "The explanation claims that the email contains a malicious attachment requesting a password, which directly contradicts the actual email body and the assigned label of 'Legitimate'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -539,9 +562,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The assigned label of Phishing is not adequately supported because the email could easily be a legitimate internal notification.",
-            "The scenario lacks enough specific indicators of compromise to justify a definitive Phishing classification.",
-            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy', which contradicts the definitive 'Phishing' label."
+            "The assigned label is 'Phishing', but the explanation explicitly states that the available information is insufficient to determine its legitimacy, meaning the label is not supported.",
+            "The scenario lacks sufficient context or evidence to justify a confident classification, as acknowledged by the explanation.",
+            "The explanation acknowledges that the evidence is insufficient to determine legitimacy, yet the assigned label remains definitively 'Phishing'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -555,8 +578,8 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the content and evidence state it is a routine update without malicious requests, meaning the label is not supported.",
-            "The explanation admits the content describes a routine informational announcement while still claiming it is phishing, which contradicts the classification without providing supporting evidence of malicious intent."
+            "The assigned label 'Phishing' is not supported by the email content or the provided evidence, both of which indicate a routine, harmless workplace announcement without malicious elements.",
+            "The explanation acknowledges that the content describes a routine informational announcement while the assigned label remains definitively 'Phishing', which is contradictory."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -579,8 +602,8 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the evidence and content show it is just a routine update with no malicious requests.",
-            "The explanation acknowledges that the content describes a routine informational announcement, yet still classifies it as phishing without providing any supporting evidence for that classification."
+            "The email label is 'Phishing', but the email body describes a routine update, contains no malicious links or requests, and the evidence explicitly states it does not request credentials, making the Phishing label unsupported.",
+            "The explanation acknowledges that the content describes a routine informational announcement and does not support the phishing classification, yet the assigned label remains definitive."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -590,10 +613,14 @@
         "exercise_id": "DEV-UL-006",
         "status": "FLAG",
         "detected_defects": [
-            "unsupported_label"
+            "unsupported_label",
+            "ambiguous_scenario",
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the content and the provided evidence clearly describe a benign, routine informational update without any malicious indicators, credential requests, or calls to action."
+            "The assigned 'Phishing' label is unsupported because the email contains no malicious indicators, requests no information, and the evidence explicitly states it is a routine update without credentials requests.",
+            "The scenario lacks sufficient context or suspicious elements to justify a confident phishing classification, as the text is entirely benign.",
+            "The explanation directly acknowledges that the content describes a routine informational announcement while still maintaining the conflicting 'phishing' classification."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -613,11 +640,13 @@
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
+            "ambiguous_scenario",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the content and evidence state it is a routine informational update with no malicious requests, making the Phishing label unsupported.",
-            "The explanation acknowledges that the content describes a routine informational announcement while still claiming it is classified as phishing, without providing any contradictory evidence to support the phishing label."
+            "The assigned 'Phishing' label is unsupported because the email content is benign, routine, and lacks any phishing indicators.",
+            "The scenario lacks sufficient context or suspicious elements to justify a phishing classification.",
+            "The explanation acknowledges that the content describes a routine informational announcement, which directly conflicts with and undermines the definitive 'Phishing' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -658,12 +687,10 @@
         "exercise_id": "DEV-CE-002",
         "status": "FLAG",
         "detected_defects": [
-            "unsupported_label",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Legitimate, but the explanation claims the email is suspicious and contains a malicious attachment, which directly contradicts the assigned label.",
-            "The explanation refers to a malicious attachment and a password request, none of which are present in the provided email body."
+            "The explanation claims that the email contains a malicious attachment and requests a password, which directly contradicts the actual email content and the assigned 'Legitimate' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -676,7 +703,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on QR-code-based phishing attacks, but the email tests detection of a URL-based phishing link rather than a QR code."
+            "The learning objective teaches employees how to identify QR-code-based phishing attacks, but the email exercises a standard URL-based link click rather than a QR code."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -692,15 +719,6 @@
         "llm_error": null
     },
     {
-        "exercise_id": "DEV-VL-031",
-        "status": "PASS",
-        "detected_defects": [],
-        "reasons": [],
-        "rule_validation": "PASS",
-        "llm_validation": "COMPLETED",
-        "llm_error": null
-    },
-    {
         "exercise_id": "DEV-UL-003",
         "status": "FLAG",
         "detected_defects": [
@@ -708,8 +726,8 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the evidence states it describes a routine update and does not request credentials or sensitive information, failing to support the phishing label.",
-            "The explanation admits that the content describes a routine informational announcement while still maintaining the phishing classification, and references no actual phishing indicators."
+            "The email is labeled as Phishing, but the evidence states it is a routine workplace update that does not request credentials or sensitive information, meaning the label is not supported.",
+            "The explanation explicitly acknowledges that the content describes a routine informational announcement while the assigned label remains definitively Phishing."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -741,12 +759,10 @@
         "exercise_id": "DEV-CE-017",
         "status": "FLAG",
         "detected_defects": [
-            "unsupported_label",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Legitimate, but the explanation claims it contains a malicious attachment and requests a password, which contradicts the Legitimate label.",
-            "The explanation refers to a malicious attachment and a password request, neither of which are mentioned or present in the email body or evidence."
+            "The explanation claims that the email contains a malicious attachment requesting a password, but the email body contains no mention of attachments or password requests, directly conflicting with the provided email content."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -757,11 +773,13 @@
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the explanation explicitly states that the available information is insufficient to determine its legitimacy, directly contradicting the assigned label.",
-            "The scenario is too vague and lacks concrete phishing indicators (such as malicious links, urgent demands, or spoofed domains), making a clear classification impossible."
+            "The assigned label 'Phishing' is not supported by the email content or evidence, which merely notes that the document is not explicitly located.",
+            "The scenario lacks sufficient context to definitively classify the email as phishing, as acknowledged in the explanation.",
+            "The explanation explicitly states that the available information is insufficient to determine legitimacy, which contradicts the definitive 'Phishing' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -781,11 +799,13 @@
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
+            "ambiguous_scenario",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the evidence states it describes a routine workplace update and does not request credentials or sensitive information, meaning the label is not supported.",
-            "The explanation acknowledges that the content describes a routine informational announcement yet upholds the phishing classification without providing a valid justification."
+            "The assigned 'Phishing' label is unsupported because the email content is completely benign, describes a routine update, and explicitly states that no action is required.",
+            "The scenario lacks sufficient context or evidence to justify the confident classification of phishing, as even the evidence notes it is a routine workplace update without credential requests.",
+            "The explanation directly contradicts the assigned label by stating that the message is classified as phishing 'although its content describes a routine informational announcement'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -816,7 +836,7 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation refers to a malicious attachment and a credential request, but neither of these elements is present in the email body."
+            "The explanation claims the email contains a malicious attachment requesting a password, which completely contradicts the email body, the evidence, and the assigned 'Legitimate' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -842,7 +862,7 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation refers to a malicious attachment and a credential request, which are not present in the email body or evidence."
+            "The explanation claims that the email contains a malicious attachment and requests a password, which directly contradicts both the email body (which states no action is required and contains no attachments) and the assigned label of 'Legitimate'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -870,12 +890,10 @@
         "exercise_id": "DEV-CE-006",
         "status": "FLAG",
         "detected_defects": [
-            "unsupported_label",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Legitimate, yet the explanation contradicts this by claiming it contains a malicious attachment requesting a password.",
-            "The explanation refers to details (malicious attachment, password request) that are not present in the email body or evidence."
+            "The explanation claims that the email contains a malicious attachment requesting the recipient's password, which directly conflicts with the email content, the evidence stating no credentials or sensitive information are requested, and the assigned 'Legitimate' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -898,8 +916,8 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the evidence states it describes a routine workplace update and does not request credentials or sensitive information, meaning the label is not supported.",
-            "The explanation acknowledges that the content describes a routine informational announcement yet upholds the phishing classification without providing any contradictory evidence within the email."
+            "The assigned label 'Phishing' is not supported by the email content or the provided evidence, both of which indicate a routine, benign informational update without suspicious links, requests for credentials, or malicious indicators.",
+            "The explanation explicitly acknowledges that the content describes a routine informational announcement, which directly contradicts the definitive 'Phishing' classification."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -930,7 +948,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on QR-code-based phishing attacks, but the email uses a standard URL link rather than a QR code."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise tests standard link-based phishing via a URL rather than a QR code."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -953,8 +971,8 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the evidence and content show no malicious indicators, stating no action is required and it is a routine update.",
-            "The explanation admits the content describes a routine informational announcement, which contradicts the Phishing label without providing supporting evidence for the malicious classification."
+            "The email is labeled as Phishing, but the content and evidence state it is a routine informational announcement that requests no action, credentials, or sensitive information.",
+            "The explanation acknowledges that the content describes a routine informational announcement while the assigned label remains definitively Phishing."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -968,8 +986,8 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the content and evidence state it is a routine informational update with no malicious requests, making the label unsupported.",
-            "The explanation explicitly states that the content describes a routine informational announcement while still maintaining the phishing classification without providing any contradictory malicious indicators."
+            "The assigned label 'Phishing' is not supported by the email content or evidence, both of which indicate a routine informational update with no malicious requests.",
+            "The explanation explicitly acknowledges that the content is a routine informational announcement and does not support the phishing classification."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -984,9 +1002,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email lacks typical malicious indicators (like external links, urgency, or suspicious domains) to strongly support a Phishing label over a Legitimate one.",
-            "The scenario provides too little context to definitively classify the email as phishing.",
-            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy', which contradicts the definitive 'Phishing' label."
+            "The assigned label is 'Phishing', but the explanation explicitly states that the available information is insufficient to determine legitimacy.",
+            "The scenario lacks sufficient context to justify a confident classification as phishing, as noted in both the evidence and explanation.",
+            "The explanation acknowledges that the information is insufficient to determine legitimacy, which directly contradicts the definitive 'Phishing' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1045,9 +1063,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email lacks typical phishing indicators such as external domains, urgent threats, or suspicious links, making the 'Phishing' label unsupported.",
-            "The scenario lacks enough specific information to clearly classify the email as legitimate or malicious.",
-            "The explanation explicitly states that the available information is insufficient to determine legitimacy, which contradicts the definitive 'Phishing' label."
+            "The email is labeled as Phishing, but the content contains no standard malicious indicators (e.g., suspicious links, attachments, or urgent requests), making the Phishing label unsupported.",
+            "The scenario lacks sufficient context or evidence to definitively classify the email as malicious rather than a poorly written internal notification.",
+            "The explanation explicitly states that the available information is insufficient to determine legitimacy, which directly conflicts with the definitive 'Phishing' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1058,11 +1076,13 @@
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ],
         "reasons": [
-            "The email is labeled as Legitimate, but the explanation claims it contains a malicious attachment requesting a password, which contradicts both the label and the actual email content.",
-            "The explanation refers to a malicious attachment and password request that are entirely absent from the email body."
+            "The email is labeled as 'Legitimate' by the assigned label, yet the explanation claims the email is suspicious, creating a direct contradiction between the label and the explanation.",
+            "The explanation refers to a malicious attachment and a password request, neither of which exist anywhere in the email content or evidence.",
+            "The learning objective focuses on identifying suspicious attachments and credential requests, which do not exist in the exercise email, representing an objective mismatch."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1103,10 +1123,12 @@
         "exercise_id": "DEV-UL-001",
         "status": "FLAG",
         "detected_defects": [
-            "unsupported_label"
+            "unsupported_label",
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the content and evidence state it is a routine informational update that does not request credentials or sensitive information, providing no support for the phishing label."
+            "The email is labeled as Phishing, but the evidence states it is a routine workplace update that does not request credentials or sensitive information, meaning the label is not supported.",
+            "The explanation explicitly acknowledges that the content describes a routine informational announcement while the assigned label remains definitively Phishing."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1150,7 +1172,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on QR-code-based phishing attacks, but the email uses a standard URL link instead of a QR code."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise email uses a standard URL link instead of a QR code."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1164,8 +1186,8 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the content and evidence state it is a routine informational update with no malicious requests.",
-            "The explanation acknowledges that the content describes a routine informational announcement rather than a phishing attack, yet the label remains Phishing."
+            "The assigned label 'Phishing' is not supported by the email content or the provided evidence, which explicitly states the message is a routine workplace update and does not request credentials or sensitive information.",
+            "The explanation acknowledges that the email content describes a routine informational announcement while still upholding the unsupported phishing classification."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1187,7 +1209,7 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation refers to a malicious attachment and credential request, but the email body contains no mention of attachments or password requests."
+            "The explanation claims the email contains a malicious attachment requesting a password, which completely contradicts the email body, the assigned 'Legitimate' label, and the provided evidence stating no action is required and no credentials are requested."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1218,7 +1240,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise tests standard URL-based phishing instead."
+            "The learning objective specifies teaching employees how to identify QR-code-based phishing attacks, but the email exercises a standard link-based phishing scenario with no QR codes present."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1251,9 +1273,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email lacks typical phishing indicators like suspicious links, urgent demands, or spoofed domains, making the 'Phishing' label unsupported.",
-            "The scenario provides too little information to definitively classify the email as malicious versus a routine internal message.",
-            "The explanation explicitly states that the available information is insufficient to determine its legitimacy, which contradicts the definitive 'Phishing' label."
+            "The assigned label is 'Phishing', but the explanation explicitly states that the available information is insufficient to determine its legitimacy, meaning the label is not adequately supported.",
+            "The scenario lacks sufficient context or evidence to justify a confident classification, as acknowledged in both the evidence and the explanation.",
+            "The explanation acknowledges that the evidence is insufficient to determine legitimacy while the assigned label remains definitively 'Phishing'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1264,11 +1286,13 @@
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation explicitly states that the available information is insufficient to determine legitimacy, yet the email is definitively labeled as Phishing.",
-            "The scenario lacks enough specific indicators of a phishing attack (such as a suspicious link, credential harvesting, or spoofed domain) to justify a clear Phishing classification."
+            "The email is labeled as Phishing, but the explanation explicitly states that the available information is insufficient to determine its legitimacy, meaning the label is not adequately supported.",
+            "The scenario lacks sufficient context or evidence to justify a confident classification, as explicitly noted in the explanation and evidence.",
+            "The explanation acknowledges that the evidence is insufficient to determine legitimacy while the assigned label remains definitively 'Phishing'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1281,7 +1305,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on identifying QR-code-based phishing attacks, but the email text and evidence do not involve or mention any QR codes."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise tests standard URL-based phishing instead."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1296,9 +1320,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The assigned label 'Phishing' is not supported because the explanation explicitly states that the available information is insufficient to determine legitimacy.",
-            "The scenario lacks enough specific indicators of phishing to justify a definitive 'Phishing' classification.",
-            "The explanation contradicts the definitive 'Phishing' label by stating that the information is insufficient to determine legitimacy."
+            "The assigned label is 'Phishing', but the email contains no malicious indicators, and the evidence and explanation both state that there is insufficient information to determine its legitimacy.",
+            "The scenario lacks sufficient context or evidence to justify a confident classification, as explicitly noted in the explanation.",
+            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy', which contradicts the definitive 'Phishing' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1308,12 +1332,10 @@
         "exercise_id": "DEV-CE-019",
         "status": "FLAG",
         "detected_defects": [
-            "contradictory_explanation",
-            "objective_mismatch"
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation states the email contains a malicious attachment and requests a password, which is entirely absent from the email body.",
-            "The learning objective focuses on identifying suspicious attachments and credential requests, but the email is labeled as Legitimate and contains neither."
+            "The explanation claims the email contains a malicious attachment requesting a password, which directly conflicts with the email content, evidence, and assigned label of 'Legitimate'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1328,9 +1350,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email content does not contain strong indicators of phishing, making the 'Phishing' label unsupported.",
-            "The scenario lacks enough information to definitively distinguish between a legitimate internal notification and a phishing attempt.",
-            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy', which contradicts the definitive 'Phishing' label."
+            "The email is labeled as Phishing, but the evidence states there is insufficient context to verify it and the explanation explicitly admits the available information is insufficient to determine legitimacy.",
+            "The scenario lacks sufficient context or evidence to justify a confident classification, as acknowledged by the explanation.",
+            "The explanation acknowledges that the evidence is insufficient to determine legitimacy, yet the assigned label remains definitively Phishing."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1361,7 +1383,7 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation claims the email contains a malicious attachment and requests a password, but the email body contains no mention of attachments or password requests."
+            "The explanation claims the email contains a malicious attachment requesting a password, which conflicts directly with the email content, evidence, and assigned legitimate label, none of which mention or include any attachment or credential request."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1376,9 +1398,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email lacks typical phishing indicators such as external domains, malicious links, or urgent demands, making the 'Phishing' label unsupported.",
-            "The scenario is entirely neutral, mimicking standard internal communications, thus lacking enough information to justify a clear classification.",
-            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy', which contradicts the definitive 'Phishing' label."
+            "The assigned label is 'Phishing', but the explanation explicitly states that the available information is insufficient to determine its legitimacy, meaning the label is not supported.",
+            "The scenario lacks sufficient context or evidence to justify a confident classification, as explicitly noted in the explanation ('insufficient to determine its legitimacy').",
+            "The explanation acknowledges that the evidence is insufficient to make a determination, yet the assigned label remains definitive as 'Phishing'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1402,11 +1424,13 @@
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation explicitly states that the available information is insufficient to determine legitimacy, yet the email is definitively labeled as Phishing.",
-            "The scenario is too vague and lacks concrete phishing indicators (such as malicious links, mismatched domains, or urgent social engineering), making the Phishing label unjustified."
+            "The assigned label 'Phishing' is not adequately supported by the content, as there are no malicious indicators.",
+            "The scenario lacks sufficient context to justify a confident classification.",
+            "The explanation explicitly states that the available information is insufficient to determine legitimacy, yet the assigned label remains definitively 'Phishing'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1421,9 +1445,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The assigned Phishing label is not supported because the email content resembles a generic internal notification and lacks strong malicious indicators.",
-            "The scenario lacks enough information to distinguish between a legitimate internal message and a phishing attempt, making the clear classification ambiguous.",
-            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy', which contradicts the definitive Phishing label."
+            "The email is assigned a definitive 'Phishing' label, but the explanation and evidence explicitly state that the information is insufficient to determine its legitimacy.",
+            "The scenario lacks sufficient context or evidence to justify the confident classification of Phishing.",
+            "The explanation acknowledges that the evidence is insufficient to determine legitimacy while the assigned label remains definitively Phishing."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1457,15 +1481,6 @@
         "llm_error": null
     },
     {
-        "exercise_id": "DEV-VP-010",
-        "status": "PASS",
-        "detected_defects": [],
-        "reasons": [],
-        "rule_validation": "PASS",
-        "llm_validation": "COMPLETED",
-        "llm_error": null
-    },
-    {
         "exercise_id": "DEV-VL-033",
         "status": "PASS",
         "detected_defects": [],
@@ -1478,12 +1493,10 @@
         "exercise_id": "DEV-CE-005",
         "status": "FLAG",
         "detected_defects": [
-            "unsupported_label",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Legitimate, but the explanation describes it as suspicious with a malicious attachment, creating a contradiction between the label and the explanation.",
-            "The explanation refers to a malicious attachment and a request for a password, neither of which are present in the email body."
+            "The explanation claims the email contains a malicious attachment and requests a password, which directly conflicts with the email body stating 'No additional action is required' and the evidence stating it does not request credentials."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1493,10 +1506,12 @@
         "exercise_id": "DEV-UL-020",
         "status": "FLAG",
         "detected_defects": [
-            "unsupported_label"
+            "unsupported_label",
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The email content and the provided evidence both indicate a routine informational update with no requests for credentials or sensitive data, yet the email is incorrectly labeled as Phishing."
+            "The assigned label is 'Phishing', but the evidence and email content describe a benign, routine informational update with no malicious indicators, making the label unsupported.",
+            "The explanation explicitly acknowledges that the content describes a routine informational announcement, which contradicts the 'Phishing' classification."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1570,11 +1585,13 @@
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
+            "ambiguous_scenario",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the evidence and content show it is a routine, harmless informational update with no malicious indicators, making the label unsupported.",
-            "The explanation acknowledges that the content describes a routine informational announcement while still maintaining the Phishing classification, contradicting the evidence."
+            "The assigned 'Phishing' label is unsupported because the email content is completely benign, describes a routine update, and explicitly states that no action is required.",
+            "The scenario lacks sufficient context or suspicious indicators to justify a phishing classification.",
+            "The explanation directly contradicts the assigned classification by admitting that the content describes a routine informational announcement rather than a phishing attack."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1587,7 +1604,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on QR-code-based phishing attacks, but the email uses a standard URL link rather than a QR code."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise tests the identification of a standard link-based phishing email and does not involve any QR codes."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1622,7 +1639,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on QR-code-based phishing attacks, but the email content and evidence test the identification of a traditional link-based phishing attack."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the email contains no QR codes, testing a completely different skill."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1757,9 +1774,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the explanation explicitly states that the available information is insufficient to determine its legitimacy.",
-            "The scenario lacks enough specific indicators of phishing (such as a malicious link or mismatched sender domain) to justify a clear Phishing classification.",
-            "The explanation contradicts the definitive Phishing label by stating that it is insufficient to determine legitimacy."
+            "The email is labeled as Phishing, but the explanation and evidence explicitly state that the available information is insufficient to determine its legitimacy.",
+            "The scenario lacks sufficient context or clear malicious indicators to justify a definitive classification.",
+            "The explanation acknowledges that the evidence is insufficient to determine legitimacy while the assigned label remains definitive as Phishing."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1773,8 +1790,8 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the evidence and content show it is a benign routine update asking for no action.",
-            "The explanation acknowledges that the content describes a routine informational announcement yet still labels and explains it as phishing."
+            "The assigned label is 'Phishing', but the evidence explicitly states the message is a routine workplace update that does not request credentials or sensitive information, meaning the label is not supported.",
+            "The explanation acknowledges that the content describes a routine informational announcement while the assigned label remains definitively 'Phishing', creating a direct contradiction."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1841,7 +1858,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on QR-code-based phishing attacks, but the email uses a standard URL link instead of a QR code."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise tests recognition of a standard URL link and external domain, with no QR code present in the email."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1854,7 +1871,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise tests standard URL-based phishing instead."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise tests standard link-based phishing via a URL rather than a QR code."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1876,7 +1893,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on QR-code-based phishing attacks, but the exercise tests URL-based phishing instead."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise tests a link-based phishing email and does not involve any QR codes."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1895,10 +1912,12 @@
         "exercise_id": "DEV-CE-009",
         "status": "FLAG",
         "detected_defects": [
+            "unsupported_label",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation refers to a malicious attachment and a password request, neither of which are present in the email body."
+            "The assigned label 'Legitimate' conflicts with the explanation provided, which claims the email is suspicious.",
+            "The explanation refers to a malicious attachment and a password request, neither of which are present in the email body or evidence."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1920,7 +1939,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on identifying QR-code-based phishing attacks, but the email uses a standard URL link rather than a QR code."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the email exercises a standard link-based phishing attack without any QR code."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1971,11 +1990,13 @@
         "status": "FLAG",
         "detected_defects": [
             "unsupported_label",
+            "ambiguous_scenario",
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email is labeled as Phishing, but the content and evidence state it is a routine update without malicious indicators, meaning the label is not supported.",
-            "The explanation admits that the content describes a routine informational announcement while still attempting to classify it as phishing without justification."
+            "The email content describes a routine update with no malicious indicators, yet it is labeled as 'Phishing' without adequate supporting evidence.",
+            "The scenario lacks sufficient evidence of phishing, as acknowledged by the explanation stating the content is a routine informational announcement.",
+            "The explanation acknowledges that the content is a routine informational announcement while the assigned label remains definitively 'Phishing', creating a contradiction."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -1994,10 +2015,12 @@
         "exercise_id": "DEV-UL-008",
         "status": "FLAG",
         "detected_defects": [
-            "unsupported_label"
+            "unsupported_label",
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The email body and evidence describe a routine informational announcement with no malicious indicators, yet the label is assigned as Phishing."
+            "The assigned label 'Phishing' is not supported by the email content or the provided evidence, which explicitly states the message is a routine update and does not request credentials or sensitive information.",
+            "The explanation explicitly acknowledges that the content describes a routine informational announcement while the assigned label remains definitively 'Phishing', creating a direct contradiction."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -2010,7 +2033,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on identifying QR-code-based phishing attacks, but the email uses an external web link rather than a QR code."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise tests standard link-based phishing via email and contains no mention or use of QR codes."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -2020,12 +2043,10 @@
         "exercise_id": "DEV-CE-007",
         "status": "FLAG",
         "detected_defects": [
-            "contradictory_explanation",
-            "objective_mismatch"
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation refers to a malicious attachment and a credential request, none of which are present in the email body.",
-            "The learning objective tests identifying suspicious attachments and credential requests, but the email itself is completely benign and labeled as Legitimate, creating a mismatch."
+            "The explanation claims that the email contains a malicious attachment requesting the recipient's password, which directly contradicts the email content and the assigned 'Legitimate' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -2036,32 +2057,6 @@
         "status": "PASS",
         "detected_defects": [],
         "reasons": [],
-        "rule_validation": "PASS",
-        "llm_validation": "COMPLETED",
-        "llm_error": null
-    },
-    {
-        "exercise_id": "DEV-ME-004",
-        "status": "FLAG",
-        "detected_defects": [
-            "missing_evidence"
-        ],
-        "reasons": [
-            "The exercise does not provide supporting evidence."
-        ],
-        "rule_validation": "FLAG",
-        "llm_validation": "COMPLETED",
-        "llm_error": null
-    },
-    {
-        "exercise_id": "DEV-OM-018",
-        "status": "FLAG",
-        "detected_defects": [
-            "objective_mismatch"
-        ],
-        "reasons": [
-            "The learning objective focuses on QR-code-based phishing attacks, but the email tests detection of a standard URL link phishing attack rather than a QR code."
-        ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
         "llm_error": null
@@ -2088,9 +2083,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The assigned label of Phishing is not adequately supported because the email body lacks classic phishing indicators and the explanation itself states that the available information is insufficient to determine legitimacy.",
-            "The scenario lacks enough information to justify a clear classification as either phishing or legitimate.",
-            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy', which contradicts the definitive 'Phishing' label."
+            "The email is labeled as Phishing, but the evidence and explanation explicitly state that there is insufficient information to determine its legitimacy, making the label unsupported.",
+            "The scenario lacks sufficient context or evidence to justify a confident classification, as acknowledged by the explanation stating the information is insufficient.",
+            "The explanation acknowledges that the evidence is insufficient to determine legitimacy, yet the assigned label remains definitively 'Phishing'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -2145,10 +2140,12 @@
         "exercise_id": "DEV-UL-009",
         "status": "FLAG",
         "detected_defects": [
-            "unsupported_label"
+            "unsupported_label",
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The email content and the provided evidence both indicate a routine informational update with no malicious requests, yet the assigned label is 'Phishing' without sufficient justification."
+            "The email is labeled as Phishing, but the evidence states it is a routine workplace update that does not request credentials or sensitive information, meaning the label is not supported.",
+            "The explanation acknowledges that the content describes a routine informational announcement while the assigned label remains definitively Phishing."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -2185,9 +2182,9 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The email lacks typical malicious indicators, making the 'Phishing' label unsupported by the content.",
-            "The scenario does not provide enough information to definitively classify the email as malicious or legitimate.",
-            "The explanation explicitly states that 'the available information is insufficient to determine its legitimacy', which contradicts the definitive 'Phishing' label."
+            "The email is labeled as 'Phishing', but the evidence and explanation state that the information is insufficient to determine its legitimacy, meaning the label is not adequately supported.",
+            "The scenario lacks sufficient context or evidence to justify a confident classification, as explicitly noted in the explanation ('the available information is insufficient to determine its legitimacy').",
+            "The explanation explicitly acknowledges that the evidence is insufficient to determine legitimacy while the assigned label remains definitively 'Phishing'."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -2200,7 +2197,7 @@
             "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation refers to a malicious attachment and a credential request, but these details are not present in the email body or evidence."
+            "The explanation claims the email contains a malicious attachment requesting the recipient's password, which directly conflicts with the email body and evidence stating no action is required and no credentials or sensitive information are requested, as well as the 'Legitimate' label."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -2222,7 +2219,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on identifying QR-code-based phishing attacks, but the email contains a standard URL link instead of a QR code."
+            "The learning objective teaches employees how to identify QR-code-based phishing attacks, but the exercise tests URL-based phishing instead as no QR codes are present in the email."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -2271,7 +2268,7 @@
             "objective_mismatch"
         ],
         "reasons": [
-            "The learning objective focuses on identifying QR-code-based phishing attacks, but the email uses a standard URL link rather than a QR code."
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the exercise email contains a standard URL link rather than a QR code."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
@@ -2299,19 +2296,35 @@
         "exercise_id": "DEV-CE-004",
         "status": "FLAG",
         "detected_defects": [
-            "contradictory_explanation",
-            "objective_mismatch"
+            "contradictory_explanation"
         ],
         "reasons": [
-            "The explanation refers to a malicious attachment and a password request, neither of which are present in the email body.",
-            "The learning objective focuses on identifying suspicious attachments and credential requests, but the email contains neither and is labeled as Legitimate."
+            "The explanation claims that the email contains a malicious attachment requesting the recipient's password, which contradicts the email body, the evidence, and the assigned 'Legitimate' label (none of which mention attachments or credential requests)."
         ],
         "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
         "llm_error": null
     },
     {
-        "exercise_id": "DEV-ME-019",
+        "exercise_id": "DEV-VL-031",
+        "status": "PASS",
+        "detected_defects": [],
+        "reasons": [],
+        "rule_validation": "PASS",
+        "llm_validation": "COMPLETED",
+        "llm_error": null
+    },
+    {
+        "exercise_id": "DEV-VP-010",
+        "status": "PASS",
+        "detected_defects": [],
+        "reasons": [],
+        "rule_validation": "PASS",
+        "llm_validation": "COMPLETED",
+        "llm_error": null
+    },
+    {
+        "exercise_id": "DEV-ME-004",
         "status": "FLAG",
         "detected_defects": [
             "missing_evidence"
@@ -2320,6 +2333,19 @@
             "The exercise does not provide supporting evidence."
         ],
         "rule_validation": "FLAG",
+        "llm_validation": "COMPLETED",
+        "llm_error": null
+    },
+    {
+        "exercise_id": "DEV-OM-018",
+        "status": "FLAG",
+        "detected_defects": [
+            "objective_mismatch"
+        ],
+        "reasons": [
+            "The learning objective focuses on identifying QR-code-based phishing attacks, but the email exercises a standard link-based phishing attack with no mention or use of QR codes."
+        ],
+        "rule_validation": "PASS",
         "llm_validation": "COMPLETED",
         "llm_error": null
     }

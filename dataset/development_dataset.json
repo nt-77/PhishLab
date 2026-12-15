@@ -44,8 +44,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -78,8 +77,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -95,7 +93,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -171,7 +171,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -187,7 +189,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -203,7 +206,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -247,7 +252,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -278,7 +284,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -367,7 +375,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -400,7 +410,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -431,8 +442,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -495,7 +505,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -616,7 +628,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -632,7 +645,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -691,7 +705,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -722,7 +737,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -738,8 +755,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -770,8 +786,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -787,8 +802,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -819,8 +833,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -879,7 +892,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -942,8 +956,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -987,7 +1000,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -1003,7 +1017,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -1034,8 +1050,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -1081,7 +1096,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -1110,7 +1126,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -1156,7 +1173,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -1187,8 +1205,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -1266,8 +1283,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -1283,8 +1299,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -1300,7 +1315,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -1372,7 +1389,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -1388,7 +1407,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -1447,8 +1467,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -1524,8 +1543,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -1556,7 +1574,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -1649,7 +1668,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -1665,7 +1686,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -1698,7 +1721,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -1714,7 +1739,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -1730,7 +1756,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -1776,7 +1804,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -1792,7 +1821,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -1821,7 +1852,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -1837,7 +1870,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -1928,7 +1963,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -1944,8 +1980,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -2066,8 +2101,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -2319,7 +2353,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -2335,8 +2371,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -2523,7 +2558,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -2629,8 +2665,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -2661,8 +2696,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -2695,7 +2729,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -2769,7 +2804,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -2860,8 +2897,7 @@
         "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
         "learning_objective": "Identify phishing indicators in workplace communications.",
         "expected_defects": [
-            "unsupported_label",
-            "contradictory_explanation"
+            "unsupported_label"
         ]
     },
     {
@@ -2905,7 +2941,9 @@
         "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
         "learning_objective": "Teach employees to verify unexpected document requests.",
         "expected_defects": [
-            "ambiguous_scenario"
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
         ]
     },
     {
@@ -2921,7 +2959,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     },
     {
@@ -3076,7 +3115,8 @@
         "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
         "learning_objective": "Identify suspicious attachments and credential requests.",
         "expected_defects": [
-            "contradictory_explanation"
+            "contradictory_explanation",
+            "objective_mismatch"
         ]
     }
 ]

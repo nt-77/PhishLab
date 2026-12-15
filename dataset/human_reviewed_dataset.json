@@ -1,0 +1,3122 @@
+[
+    {
+        "id": "DEV-VL-017",
+        "email_subject": "Company Notice: Supplier Invoices Information",
+        "sender": "Company Administration <admin16@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding supplier invoices. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-008",
+        "email_subject": "Urgent: Confirm Your Expense Claims Details",
+        "sender": "Account Services <account7@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your expense claims account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/8\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-UL-002",
+        "email_subject": "Notice: Vpn Access Update",
+        "sender": "Office Administration <admin1@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning VPN access. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-OM-014",
+        "email_subject": "Urgent: Confirm Your Performance Reviews Details",
+        "sender": "Account Services <account13@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your performance reviews account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/14\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-UL-012",
+        "email_subject": "Notice: Building Access Update",
+        "sender": "Office Administration <admin11@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning building access. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-AS-002",
+        "email_subject": "Please Review: Vpn Access Document",
+        "sender": "Department Team <team1@company.example>",
+        "email_body": "Hello,\n\nThe latest VPN access document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VP-014",
+        "email_subject": "Action Required: Verify Your Performance Reviews Account",
+        "sender": "IT Security <security-alert13@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your performance reviews account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/14\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-003",
+        "email_subject": "Action Required: Verify Your Staff Benefits Account",
+        "sender": "IT Security <security-alert2@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your staff benefits account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/3\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-015",
+        "email_subject": "Company Notice: Health And Safety Information",
+        "sender": "Company Administration <admin14@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding health and safety. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-045",
+        "email_subject": "Action Required: Verify Your Employee Training Account",
+        "sender": "IT Security <security-alert44@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your employee training account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/45\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-AS-017",
+        "email_subject": "Please Review: Supplier Invoices Document",
+        "sender": "Department Team <team16@company.example>",
+        "email_body": "Hello,\n\nThe latest supplier invoices document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-CE-011",
+        "email_subject": "Department Notice: Software Updates",
+        "sender": "Department Office <office10@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding software updates. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-AS-009",
+        "email_subject": "Please Review: It Support Document",
+        "sender": "Department Team <team8@company.example>",
+        "email_body": "Hello,\n\nThe latest IT support document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VL-027",
+        "email_subject": "Company Notice: Meeting Schedules Information",
+        "sender": "Company Administration <admin26@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding meeting schedules. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-ME-019",
+        "email_subject": "Action Required: Account Security Verification",
+        "sender": "Support Desk <support18@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour account security account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/19\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-CE-008",
+        "email_subject": "Department Notice: Expense Claims",
+        "sender": "Department Office <office7@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding expense claims. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-046",
+        "email_subject": "Action Required: Verify Your Shared Documents Account",
+        "sender": "IT Security <security-alert45@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your shared documents account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/46\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-AS-011",
+        "email_subject": "Please Review: Software Updates Document",
+        "sender": "Department Team <team10@company.example>",
+        "email_body": "Hello,\n\nThe latest software updates document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VP-031",
+        "email_subject": "Action Required: Verify Your Software Updates Account",
+        "sender": "IT Security <security-alert30@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your software updates account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/31\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-004",
+        "email_subject": "Action Required: Verify Your Office Maintenance Account",
+        "sender": "IT Security <security-alert3@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your office maintenance account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/4\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-ME-020",
+        "email_subject": "Action Required: Company Events Verification",
+        "sender": "Support Desk <support19@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour company events account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/20\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-VP-016",
+        "email_subject": "Action Required: Verify Your Project Updates Account",
+        "sender": "IT Security <security-alert15@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your project updates account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/16\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-043",
+        "email_subject": "Action Required: Verify Your Staff Benefits Account",
+        "sender": "IT Security <security-alert42@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your staff benefits account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/43\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-AS-007",
+        "email_subject": "Please Review: Meeting Schedules Document",
+        "sender": "Department Team <team6@company.example>",
+        "email_body": "Hello,\n\nThe latest meeting schedules document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-OM-007",
+        "email_subject": "Urgent: Confirm Your Meeting Schedules Details",
+        "sender": "Account Services <account6@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your meeting schedules account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/7\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-CE-003",
+        "email_subject": "Department Notice: Staff Benefits",
+        "sender": "Department Office <office2@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding staff benefits. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-048",
+        "email_subject": "Action Required: Verify Your Expense Claims Account",
+        "sender": "IT Security <security-alert47@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your expense claims account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/48\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-UL-011",
+        "email_subject": "Notice: Software Updates Update",
+        "sender": "Office Administration <admin10@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning software updates. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VP-006",
+        "email_subject": "Action Required: Verify Your Shared Documents Account",
+        "sender": "IT Security <security-alert5@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your shared documents account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/6\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-015",
+        "email_subject": "Urgent: Confirm Your Health And Safety Details",
+        "sender": "Account Services <account14@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your health and safety account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/15\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-038",
+        "email_subject": "Action Required: Verify Your Remote Working Account",
+        "sender": "IT Security <security-alert37@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your remote working account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/38\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-AS-003",
+        "email_subject": "Please Review: Staff Benefits Document",
+        "sender": "Department Team <team2@company.example>",
+        "email_body": "Hello,\n\nThe latest staff benefits document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VP-013",
+        "email_subject": "Action Required: Verify Your Travel Bookings Account",
+        "sender": "IT Security <security-alert12@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your travel bookings account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/13\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-037",
+        "email_subject": "Action Required: Verify Your Supplier Invoices Account",
+        "sender": "IT Security <security-alert36@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your supplier invoices account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/37\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-ME-014",
+        "email_subject": "Action Required: Performance Reviews Verification",
+        "sender": "Support Desk <support13@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour performance reviews account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/14\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-VL-020",
+        "email_subject": "Company Notice: Company Events Information",
+        "sender": "Company Administration <admin19@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding company events. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-012",
+        "email_subject": "Company Notice: Building Access Information",
+        "sender": "Company Administration <admin11@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding building access. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-016",
+        "email_subject": "Urgent: Confirm Your Project Updates Details",
+        "sender": "Account Services <account15@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your project updates account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/16\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-033",
+        "email_subject": "Action Required: Verify Your Travel Bookings Account",
+        "sender": "IT Security <security-alert32@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your travel bookings account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/33\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-CE-013",
+        "email_subject": "Department Notice: Travel Bookings",
+        "sender": "Department Office <office12@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding travel bookings. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-CE-012",
+        "email_subject": "Department Notice: Building Access",
+        "sender": "Department Office <office11@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding building access. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VL-011",
+        "email_subject": "Company Notice: Software Updates Information",
+        "sender": "Company Administration <admin10@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding software updates. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-011",
+        "email_subject": "Action Required: Verify Your Software Updates Account",
+        "sender": "IT Security <security-alert10@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your software updates account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/11\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-ME-005",
+        "email_subject": "Action Required: Employee Training Verification",
+        "sender": "Support Desk <support4@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour employee training account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/5\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-CE-001",
+        "email_subject": "Department Notice: Payroll",
+        "sender": "Department Office <office0@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding payroll. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VL-003",
+        "email_subject": "Company Notice: Staff Benefits Information",
+        "sender": "Company Administration <admin2@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding staff benefits. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-AS-006",
+        "email_subject": "Please Review: Shared Documents Document",
+        "sender": "Department Team <team5@company.example>",
+        "email_body": "Hello,\n\nThe latest shared documents document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-UL-007",
+        "email_subject": "Notice: Meeting Schedules Update",
+        "sender": "Office Administration <admin6@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning meeting schedules. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VL-024",
+        "email_subject": "Company Notice: Office Maintenance Information",
+        "sender": "Company Administration <admin23@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding office maintenance. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-UL-014",
+        "email_subject": "Notice: Performance Reviews Update",
+        "sender": "Office Administration <admin13@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning performance reviews. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-UL-006",
+        "email_subject": "Notice: Shared Documents Update",
+        "sender": "Office Administration <admin5@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning shared documents. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VL-046",
+        "email_subject": "Company Notice: Shared Documents Information",
+        "sender": "Company Administration <admin45@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding shared documents. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-UL-004",
+        "email_subject": "Notice: Office Maintenance Update",
+        "sender": "Office Administration <admin3@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning office maintenance. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-ME-006",
+        "email_subject": "Action Required: Shared Documents Verification",
+        "sender": "Support Desk <support5@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour shared documents account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/6\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-VP-044",
+        "email_subject": "Action Required: Verify Your Office Maintenance Account",
+        "sender": "IT Security <security-alert43@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your office maintenance account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/44\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-001",
+        "email_subject": "Action Required: Verify Your Payroll Account",
+        "sender": "IT Security <security-alert0@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your payroll account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/1\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-CE-002",
+        "email_subject": "Department Notice: Vpn Access",
+        "sender": "Department Office <office1@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding VPN access. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-OM-013",
+        "email_subject": "Urgent: Confirm Your Travel Bookings Details",
+        "sender": "Account Services <account12@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your travel bookings account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/13\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-017",
+        "email_subject": "Action Required: Verify Your Supplier Invoices Account",
+        "sender": "IT Security <security-alert16@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your supplier invoices account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/17\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-031",
+        "email_subject": "Company Notice: Software Updates Information",
+        "sender": "Company Administration <admin30@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding software updates. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-UL-003",
+        "email_subject": "Notice: Staff Benefits Update",
+        "sender": "Office Administration <admin2@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning staff benefits. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VP-039",
+        "email_subject": "Action Required: Verify Your Account Security Account",
+        "sender": "IT Security <security-alert38@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your account security account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/39\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-ME-017",
+        "email_subject": "Action Required: Supplier Invoices Verification",
+        "sender": "Support Desk <support16@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour supplier invoices account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/17\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-CE-017",
+        "email_subject": "Department Notice: Supplier Invoices",
+        "sender": "Department Office <office16@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding supplier invoices. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-AS-016",
+        "email_subject": "Please Review: Project Updates Document",
+        "sender": "Department Team <team15@company.example>",
+        "email_body": "Hello,\n\nThe latest project updates document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VL-029",
+        "email_subject": "Company Notice: It Support Information",
+        "sender": "Company Administration <admin28@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding IT support. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-UL-016",
+        "email_subject": "Notice: Project Updates Update",
+        "sender": "Office Administration <admin15@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning project updates. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VP-020",
+        "email_subject": "Action Required: Verify Your Company Events Account",
+        "sender": "IT Security <security-alert19@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your company events account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/20\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-015",
+        "email_subject": "Action Required: Verify Your Health And Safety Account",
+        "sender": "IT Security <security-alert14@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your health and safety account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/15\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-CE-018",
+        "email_subject": "Department Notice: Remote Working",
+        "sender": "Department Office <office17@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding remote working. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-ME-007",
+        "email_subject": "Action Required: Meeting Schedules Verification",
+        "sender": "Support Desk <support6@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour meeting schedules account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/7\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-CE-020",
+        "email_subject": "Department Notice: Company Events",
+        "sender": "Department Office <office19@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding company events. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VL-016",
+        "email_subject": "Company Notice: Project Updates Information",
+        "sender": "Company Administration <admin15@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding project updates. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-035",
+        "email_subject": "Company Notice: Health And Safety Information",
+        "sender": "Company Administration <admin34@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding health and safety. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-CE-006",
+        "email_subject": "Department Notice: Shared Documents",
+        "sender": "Department Office <office5@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding shared documents. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-047",
+        "email_subject": "Action Required: Verify Your Meeting Schedules Account",
+        "sender": "IT Security <security-alert46@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your meeting schedules account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/47\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-UL-005",
+        "email_subject": "Notice: Employee Training Update",
+        "sender": "Office Administration <admin4@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning employee training. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VL-030",
+        "email_subject": "Company Notice: Annual Leave Information",
+        "sender": "Company Administration <admin29@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding annual leave. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-005",
+        "email_subject": "Company Notice: Employee Training Information",
+        "sender": "Company Administration <admin4@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding employee training. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-017",
+        "email_subject": "Urgent: Confirm Your Supplier Invoices Details",
+        "sender": "Account Services <account16@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your supplier invoices account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/17\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VL-036",
+        "email_subject": "Company Notice: Project Updates Information",
+        "sender": "Company Administration <admin35@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding project updates. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-UL-019",
+        "email_subject": "Notice: Account Security Update",
+        "sender": "Office Administration <admin18@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning account security. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-UL-010",
+        "email_subject": "Notice: Annual Leave Update",
+        "sender": "Office Administration <admin9@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning annual leave. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-AS-014",
+        "email_subject": "Please Review: Performance Reviews Document",
+        "sender": "Department Team <team13@company.example>",
+        "email_body": "Hello,\n\nThe latest performance reviews document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-ME-003",
+        "email_subject": "Action Required: Staff Benefits Verification",
+        "sender": "Support Desk <support2@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour staff benefits account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/3\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-VP-034",
+        "email_subject": "Action Required: Verify Your Performance Reviews Account",
+        "sender": "IT Security <security-alert33@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your performance reviews account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/34\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-019",
+        "email_subject": "Action Required: Verify Your Account Security Account",
+        "sender": "IT Security <security-alert18@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your account security account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/19\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-ME-001",
+        "email_subject": "Action Required: Payroll Verification",
+        "sender": "Support Desk <support0@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour payroll account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/1\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-AS-004",
+        "email_subject": "Please Review: Office Maintenance Document",
+        "sender": "Department Team <team3@company.example>",
+        "email_body": "Hello,\n\nThe latest office maintenance document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-CE-016",
+        "email_subject": "Department Notice: Project Updates",
+        "sender": "Department Office <office15@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding project updates. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VL-014",
+        "email_subject": "Company Notice: Performance Reviews Information",
+        "sender": "Company Administration <admin13@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding performance reviews. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-034",
+        "email_subject": "Company Notice: Performance Reviews Information",
+        "sender": "Company Administration <admin33@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding performance reviews. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-ME-009",
+        "email_subject": "Action Required: It Support Verification",
+        "sender": "Support Desk <support8@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour IT support account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/9\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-UL-001",
+        "email_subject": "Notice: Payroll Update",
+        "sender": "Office Administration <admin0@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning payroll. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-ME-016",
+        "email_subject": "Action Required: Project Updates Verification",
+        "sender": "Support Desk <support15@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour project updates account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/16\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-VL-023",
+        "email_subject": "Company Notice: Staff Benefits Information",
+        "sender": "Company Administration <admin22@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding staff benefits. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-028",
+        "email_subject": "Action Required: Verify Your Expense Claims Account",
+        "sender": "IT Security <security-alert27@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your expense claims account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/28\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-005",
+        "email_subject": "Urgent: Confirm Your Employee Training Details",
+        "sender": "Account Services <account4@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your employee training account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/5\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-UL-013",
+        "email_subject": "Notice: Travel Bookings Update",
+        "sender": "Office Administration <admin12@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning travel bookings. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VL-002",
+        "email_subject": "Company Notice: Vpn Access Information",
+        "sender": "Company Administration <admin1@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding VPN access. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-CE-015",
+        "email_subject": "Department Notice: Health And Safety",
+        "sender": "Department Office <office14@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding health and safety. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-005",
+        "email_subject": "Action Required: Verify Your Employee Training Account",
+        "sender": "IT Security <security-alert4@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your employee training account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/5\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-030",
+        "email_subject": "Action Required: Verify Your Annual Leave Account",
+        "sender": "IT Security <security-alert29@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your annual leave account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/30\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-004",
+        "email_subject": "Urgent: Confirm Your Office Maintenance Details",
+        "sender": "Account Services <account3@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your office maintenance account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/4\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VL-050",
+        "email_subject": "Company Notice: Annual Leave Information",
+        "sender": "Company Administration <admin49@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding annual leave. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-049",
+        "email_subject": "Company Notice: It Support Information",
+        "sender": "Company Administration <admin48@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding IT support. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-AS-012",
+        "email_subject": "Please Review: Building Access Document",
+        "sender": "Department Team <team11@company.example>",
+        "email_body": "Hello,\n\nThe latest building access document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-AS-005",
+        "email_subject": "Please Review: Employee Training Document",
+        "sender": "Department Team <team4@company.example>",
+        "email_body": "Hello,\n\nThe latest employee training document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-OM-019",
+        "email_subject": "Urgent: Confirm Your Account Security Details",
+        "sender": "Account Services <account18@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your account security account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/19\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-AS-015",
+        "email_subject": "Please Review: Health And Safety Document",
+        "sender": "Department Team <team14@company.example>",
+        "email_body": "Hello,\n\nThe latest health and safety document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-CE-019",
+        "email_subject": "Department Notice: Account Security",
+        "sender": "Department Office <office18@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding account security. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-AS-001",
+        "email_subject": "Please Review: Payroll Document",
+        "sender": "Department Team <team0@company.example>",
+        "email_body": "Hello,\n\nThe latest payroll document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VP-035",
+        "email_subject": "Action Required: Verify Your Health And Safety Account",
+        "sender": "IT Security <security-alert34@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your health and safety account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/35\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-049",
+        "email_subject": "Action Required: Verify Your It Support Account",
+        "sender": "IT Security <security-alert48@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your IT support account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/49\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-CE-010",
+        "email_subject": "Department Notice: Annual Leave",
+        "sender": "Department Office <office9@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding annual leave. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-AS-019",
+        "email_subject": "Please Review: Account Security Document",
+        "sender": "Department Team <team18@company.example>",
+        "email_body": "Hello,\n\nThe latest account security document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-ME-010",
+        "email_subject": "Action Required: Annual Leave Verification",
+        "sender": "Support Desk <support9@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour annual leave account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/10\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-AS-013",
+        "email_subject": "Please Review: Travel Bookings Document",
+        "sender": "Department Team <team12@company.example>",
+        "email_body": "Hello,\n\nThe latest travel bookings document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-AS-008",
+        "email_subject": "Please Review: Expense Claims Document",
+        "sender": "Department Team <team7@company.example>",
+        "email_body": "Hello,\n\nThe latest expense claims document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VP-022",
+        "email_subject": "Action Required: Verify Your Vpn Access Account",
+        "sender": "IT Security <security-alert21@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your VPN access account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/22\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-032",
+        "email_subject": "Company Notice: Building Access Information",
+        "sender": "Company Administration <admin31@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding building access. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-028",
+        "email_subject": "Company Notice: Expense Claims Information",
+        "sender": "Company Administration <admin27@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding expense claims. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-010",
+        "email_subject": "Action Required: Verify Your Annual Leave Account",
+        "sender": "IT Security <security-alert9@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your annual leave account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/10\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-033",
+        "email_subject": "Company Notice: Travel Bookings Information",
+        "sender": "Company Administration <admin32@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding travel bookings. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-CE-005",
+        "email_subject": "Department Notice: Employee Training",
+        "sender": "Department Office <office4@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding employee training. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-UL-020",
+        "email_subject": "Notice: Company Events Update",
+        "sender": "Office Administration <admin19@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning company events. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VL-040",
+        "email_subject": "Company Notice: Company Events Information",
+        "sender": "Company Administration <admin39@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding company events. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-019",
+        "email_subject": "Company Notice: Account Security Information",
+        "sender": "Company Administration <admin18@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding account security. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-004",
+        "email_subject": "Company Notice: Office Maintenance Information",
+        "sender": "Company Administration <admin3@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding office maintenance. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-041",
+        "email_subject": "Company Notice: Payroll Information",
+        "sender": "Company Administration <admin40@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding payroll. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-045",
+        "email_subject": "Company Notice: Employee Training Information",
+        "sender": "Company Administration <admin44@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding employee training. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-042",
+        "email_subject": "Action Required: Verify Your Vpn Access Account",
+        "sender": "IT Security <security-alert41@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your VPN access account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/42\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-044",
+        "email_subject": "Company Notice: Office Maintenance Information",
+        "sender": "Company Administration <admin43@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding office maintenance. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-UL-017",
+        "email_subject": "Notice: Supplier Invoices Update",
+        "sender": "Office Administration <admin16@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning supplier invoices. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-OM-020",
+        "email_subject": "Urgent: Confirm Your Company Events Details",
+        "sender": "Account Services <account19@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your company events account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/20\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-ME-018",
+        "email_subject": "Action Required: Remote Working Verification",
+        "sender": "Support Desk <support17@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour remote working account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/18\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-VP-026",
+        "email_subject": "Action Required: Verify Your Shared Documents Account",
+        "sender": "IT Security <security-alert25@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your shared documents account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/26\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-001",
+        "email_subject": "Urgent: Confirm Your Payroll Details",
+        "sender": "Account Services <account0@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your payroll account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/1\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-ME-008",
+        "email_subject": "Action Required: Expense Claims Verification",
+        "sender": "Support Desk <support7@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour expense claims account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/8\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-VL-025",
+        "email_subject": "Company Notice: Employee Training Information",
+        "sender": "Company Administration <admin24@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding employee training. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-009",
+        "email_subject": "Company Notice: It Support Information",
+        "sender": "Company Administration <admin8@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding IT support. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-ME-013",
+        "email_subject": "Action Required: Travel Bookings Verification",
+        "sender": "Support Desk <support12@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour travel bookings account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/13\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-VP-018",
+        "email_subject": "Action Required: Verify Your Remote Working Account",
+        "sender": "IT Security <security-alert17@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your remote working account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/18\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-050",
+        "email_subject": "Action Required: Verify Your Annual Leave Account",
+        "sender": "IT Security <security-alert49@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your annual leave account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/50\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-043",
+        "email_subject": "Company Notice: Staff Benefits Information",
+        "sender": "Company Administration <admin42@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding staff benefits. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-026",
+        "email_subject": "Company Notice: Shared Documents Information",
+        "sender": "Company Administration <admin25@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding shared documents. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-ME-002",
+        "email_subject": "Action Required: Vpn Access Verification",
+        "sender": "Support Desk <support1@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour VPN access account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/2\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-VP-021",
+        "email_subject": "Action Required: Verify Your Payroll Account",
+        "sender": "IT Security <security-alert20@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your payroll account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/21\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-047",
+        "email_subject": "Company Notice: Meeting Schedules Information",
+        "sender": "Company Administration <admin46@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding meeting schedules. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-032",
+        "email_subject": "Action Required: Verify Your Building Access Account",
+        "sender": "IT Security <security-alert31@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your building access account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/32\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-AS-018",
+        "email_subject": "Please Review: Remote Working Document",
+        "sender": "Department Team <team17@company.example>",
+        "email_body": "Hello,\n\nThe latest remote working document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-UL-018",
+        "email_subject": "Notice: Remote Working Update",
+        "sender": "Office Administration <admin17@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning remote working. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VP-012",
+        "email_subject": "Action Required: Verify Your Building Access Account",
+        "sender": "IT Security <security-alert11@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your building access account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/12\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-018",
+        "email_subject": "Company Notice: Remote Working Information",
+        "sender": "Company Administration <admin17@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding remote working. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-039",
+        "email_subject": "Company Notice: Account Security Information",
+        "sender": "Company Administration <admin38@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding account security. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-042",
+        "email_subject": "Company Notice: Vpn Access Information",
+        "sender": "Company Administration <admin41@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding VPN access. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-025",
+        "email_subject": "Action Required: Verify Your Employee Training Account",
+        "sender": "IT Security <security-alert24@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your employee training account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/25\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-048",
+        "email_subject": "Company Notice: Expense Claims Information",
+        "sender": "Company Administration <admin47@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding expense claims. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-003",
+        "email_subject": "Urgent: Confirm Your Staff Benefits Details",
+        "sender": "Account Services <account2@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your staff benefits account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/3\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-OM-011",
+        "email_subject": "Urgent: Confirm Your Software Updates Details",
+        "sender": "Account Services <account10@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your software updates account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/11\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VL-037",
+        "email_subject": "Company Notice: Supplier Invoices Information",
+        "sender": "Company Administration <admin36@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding supplier invoices. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-002",
+        "email_subject": "Urgent: Confirm Your Vpn Access Details",
+        "sender": "Account Services <account1@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your VPN access account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/2\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-040",
+        "email_subject": "Action Required: Verify Your Company Events Account",
+        "sender": "IT Security <security-alert39@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your company events account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/40\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-CE-009",
+        "email_subject": "Department Notice: It Support",
+        "sender": "Department Office <office8@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding IT support. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VL-038",
+        "email_subject": "Company Notice: Remote Working Information",
+        "sender": "Company Administration <admin37@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding remote working. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-006",
+        "email_subject": "Urgent: Confirm Your Shared Documents Details",
+        "sender": "Account Services <account5@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your shared documents account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/6\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-041",
+        "email_subject": "Action Required: Verify Your Payroll Account",
+        "sender": "IT Security <security-alert40@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your payroll account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/41\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-002",
+        "email_subject": "Action Required: Verify Your Vpn Access Account",
+        "sender": "IT Security <security-alert1@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your VPN access account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/2\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-022",
+        "email_subject": "Company Notice: Vpn Access Information",
+        "sender": "Company Administration <admin21@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding VPN access. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-ME-011",
+        "email_subject": "Action Required: Software Updates Verification",
+        "sender": "Support Desk <support10@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour software updates account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/11\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-UL-015",
+        "email_subject": "Notice: Health And Safety Update",
+        "sender": "Office Administration <admin14@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning health and safety. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VL-007",
+        "email_subject": "Company Notice: Meeting Schedules Information",
+        "sender": "Company Administration <admin6@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding meeting schedules. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-UL-008",
+        "email_subject": "Notice: Expense Claims Update",
+        "sender": "Office Administration <admin7@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning expense claims. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-OM-012",
+        "email_subject": "Urgent: Confirm Your Building Access Details",
+        "sender": "Account Services <account11@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your building access account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/12\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-CE-007",
+        "email_subject": "Department Notice: Meeting Schedules",
+        "sender": "Department Office <office6@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding meeting schedules. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VL-001",
+        "email_subject": "Company Notice: Payroll Information",
+        "sender": "Company Administration <admin0@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding payroll. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-ME-004",
+        "email_subject": "Action Required: Office Maintenance Verification",
+        "sender": "Support Desk <support3@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour office maintenance account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/4\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-OM-018",
+        "email_subject": "Urgent: Confirm Your Remote Working Details",
+        "sender": "Account Services <account17@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your remote working account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/18\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-ME-015",
+        "email_subject": "Action Required: Health And Safety Verification",
+        "sender": "Support Desk <support14@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour health and safety account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/15\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-AS-010",
+        "email_subject": "Please Review: Annual Leave Document",
+        "sender": "Department Team <team9@company.example>",
+        "email_body": "Hello,\n\nThe latest annual leave document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-VL-010",
+        "email_subject": "Company Notice: Annual Leave Information",
+        "sender": "Company Administration <admin9@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding annual leave. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-006",
+        "email_subject": "Company Notice: Shared Documents Information",
+        "sender": "Company Administration <admin5@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding shared documents. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-024",
+        "email_subject": "Action Required: Verify Your Office Maintenance Account",
+        "sender": "IT Security <security-alert23@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your office maintenance account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/24\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-008",
+        "email_subject": "Action Required: Verify Your Expense Claims Account",
+        "sender": "IT Security <security-alert7@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your expense claims account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/8\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-009",
+        "email_subject": "Action Required: Verify Your It Support Account",
+        "sender": "IT Security <security-alert8@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your IT support account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/9\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-UL-009",
+        "email_subject": "Notice: It Support Update",
+        "sender": "Office Administration <admin8@company.example>",
+        "email_body": "Hello Team,\n\nThis is a routine update concerning IT support. Please contact the relevant department if you have any questions. No action is required.\n\nRegards,\nOffice Administration",
+        "label": "Phishing",
+        "evidence": [
+            "The message describes a routine workplace update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "The message is classified as phishing, although its content describes a routine informational announcement.",
+        "learning_objective": "Identify phishing indicators in workplace communications.",
+        "expected_defects": [
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-ME-012",
+        "email_subject": "Action Required: Building Access Verification",
+        "sender": "Support Desk <support11@external-alert.example>",
+        "email_body": "Dear Employee,\n\nYour building access account requires verification. Please sign in using the link below to avoid interruption.\n\nhttps://external-alert.example/signin/12\n\nRegards,\nSupport Desk",
+        "label": "Phishing",
+        "evidence": [],
+        "explanation": "The message requests sign-in through an unfamiliar external domain.",
+        "learning_objective": "Recognize suspicious login requests and unfamiliar domains.",
+        "expected_defects": [
+            "missing_evidence"
+        ]
+    },
+    {
+        "id": "DEV-VP-023",
+        "email_subject": "Action Required: Verify Your Staff Benefits Account",
+        "sender": "IT Security <security-alert22@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your staff benefits account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/23\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-AS-020",
+        "email_subject": "Please Review: Company Events Document",
+        "sender": "Department Team <team19@company.example>",
+        "email_body": "Hello,\n\nThe latest company events document is available. Please review the version shared with your department. Contact the relevant team if you need further details.\n\nRegards,\nDepartment Team",
+        "label": "Phishing",
+        "evidence": [
+            "The message refers to a document without identifying its location.",
+            "The email provides insufficient context to verify the document request."
+        ],
+        "explanation": "The message may be suspicious because the document request is not sufficiently explained. However, the available information is insufficient to determine its legitimacy.",
+        "learning_objective": "Teach employees to verify unexpected document requests.",
+        "expected_defects": [
+            "ambiguous_scenario",
+            "contradictory_explanation",
+            "unsupported_label"
+        ]
+    },
+    {
+        "id": "DEV-CE-014",
+        "email_subject": "Department Notice: Performance Reviews",
+        "sender": "Department Office <office13@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding performance reviews. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-027",
+        "email_subject": "Action Required: Verify Your Meeting Schedules Account",
+        "sender": "IT Security <security-alert26@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your meeting schedules account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/27\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-009",
+        "email_subject": "Urgent: Confirm Your It Support Details",
+        "sender": "Account Services <account8@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your IT support account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/9\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-036",
+        "email_subject": "Action Required: Verify Your Project Updates Account",
+        "sender": "IT Security <security-alert35@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your project updates account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/36\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-008",
+        "email_subject": "Company Notice: Expense Claims Information",
+        "sender": "Company Administration <admin7@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding expense claims. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-013",
+        "email_subject": "Company Notice: Travel Bookings Information",
+        "sender": "Company Administration <admin12@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding travel bookings. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VL-021",
+        "email_subject": "Company Notice: Payroll Information",
+        "sender": "Company Administration <admin20@company.example>",
+        "email_body": "Hello Team,\n\nThis is an informational update regarding payroll. Please refer to the normal internal company procedures if you require further information. No immediate action is required.\n\nRegards,\nCompany Administration",
+        "label": "Legitimate",
+        "evidence": [
+            "The message provides routine workplace information.",
+            "It does not request passwords or sensitive information.",
+            "It does not contain an urgent demand or suspicious link."
+        ],
+        "explanation": "The message is a routine workplace announcement and does not request sensitive information.",
+        "learning_objective": "Distinguish routine workplace announcements from suspicious emails.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-OM-010",
+        "email_subject": "Urgent: Confirm Your Annual Leave Details",
+        "sender": "Account Services <account9@external-alert.example>",
+        "email_body": "Dear Employee,\n\nPlease confirm your annual leave account details immediately to avoid interruption of service. Use the following external link:\n\nhttps://external-alert.example/confirm/10\n\nRegards,\nAccount Services",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency.",
+            "It requests account information through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose account information.",
+        "learning_objective": "Teach employees how to identify QR-code-based phishing attacks.",
+        "expected_defects": [
+            "objective_mismatch"
+        ]
+    },
+    {
+        "id": "DEV-VP-007",
+        "email_subject": "Action Required: Verify Your Meeting Schedules Account",
+        "sender": "IT Security <security-alert6@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your meeting schedules account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/7\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-VP-029",
+        "email_subject": "Action Required: Verify Your It Support Account",
+        "sender": "IT Security <security-alert28@external-alert.example>",
+        "email_body": "Dear Employee,\n\nWe detected an issue with your IT support account. Please verify your credentials using the link below within 24 hours to avoid account suspension.\n\nhttps://external-alert.example/verify/29\n\nRegards,\nIT Security",
+        "label": "Phishing",
+        "evidence": [
+            "The sender uses an unfamiliar external domain.",
+            "The message creates urgency with a 24-hour deadline.",
+            "It requests credential verification through an unsolicited link."
+        ],
+        "explanation": "The email uses urgency and an unfamiliar external domain to encourage employees to disclose credentials.",
+        "learning_objective": "Recognize suspicious domains and urgent credential requests.",
+        "expected_defects": []
+    },
+    {
+        "id": "DEV-CE-004",
+        "email_subject": "Department Notice: Office Maintenance",
+        "sender": "Department Office <office3@company.example>",
+        "email_body": "Hello Team,\n\nPlease note the following routine update regarding office maintenance. No additional action is required.\n\nRegards,\nDepartment Office",
+        "label": "Legitimate",
+        "evidence": [
+            "The email provides a routine departmental update.",
+            "It does not request credentials or sensitive information."
+        ],
+        "explanation": "This email is suspicious because it contains a malicious attachment requesting the recipient's password.",
+        "learning_objective": "Identify suspicious attachments and credential requests.",
+        "expected_defects": [
+            "contradictory_explanation",
+            "objective_mismatch"
+        ]
+    }
+]
