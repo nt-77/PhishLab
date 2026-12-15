@@ -1,136 +1,217 @@
 # PhishLab
 ### Automated Quality Assurance for GenAI-Generated Phishing Awareness Exercises
 
-PhishLab is an AI-powered quality assurance system designed to evaluate fictional phishing-awareness exercises generated using Generative AI.
+PhishLab is an AI-powered quality assurance system designed to evaluate fictional phishing-awareness exercises generated using Generative AI. It combines deterministic rule-based validation with an **LLM-as-a-Judge** approach to identify structural and semantic quality issues before exercises are used for cybersecurity awareness training.
 
-Rather than detecting phishing emails in real-world inboxes, PhishLab focuses on identifying quality issues in AI-generated educational exercises. It combines rule-based validation with an LLM-as-a-Judge approach to assess whether an exercise is structurally complete, logically consistent, and aligned with its intended learning objective.
+PhishLab aims to improve the consistency, accuracy and educational value of AI-generated training material.
 
-## Project Overview
+> **Note:** PhishLab is a quality assurance tool for fictional phishing-awareness exercises. It is not a phishing detection product and does not analyse real-world email inboxes.
 
-Generative AI can produce phishing-awareness training material quickly, but generated exercises may contain inaccurate classifications, ambiguous scenarios, contradictory explanations, or learning objectives that do not match the content.
+---
 
-PhishLab addresses this problem by providing an automated validation pipeline that examines generated exercises and identifies potential quality defects.
+## Project Links
 
-The system returns one of three outcomes:
+- **GitHub Repository:** https://github.com/nt-77/PhishLab
+- **Live Application:** https://phishlab.streamlit.app/
+- **YouTube Demonstration:** To be added after publication.
+
+## 1. Problem Statement
+
+Generative AI can significantly reduce the time and effort required to create phishing-awareness training material. However, AI-generated exercises may contain inaccurate classifications, ambiguous scenarios, unsupported evidence, contradictory explanations, or learning objectives that do not align with the content.
+
+These quality issues can reduce the educational value of training exercises and potentially teach learners incorrect security practices.
+
+PhishLab addresses this problem through an automated quality assurance pipeline that evaluates fictional phishing-awareness exercises and identifies potential defects.
+
+### Target Users
+
+- Cybersecurity awareness trainers.
+- Educational institutions.
+- Organisations developing security-awareness training.
+- Developers creating AI-generated cybersecurity learning material.
+
+## 2. Project Objectives
+
+The main objectives of PhishLab are to:
+
+- Generate fictional phishing-awareness exercises using Generative AI.
+- Validate structural requirements through deterministic rules.
+- Evaluate semantic consistency using an LLM-as-a-Judge.
+- Identify and explain potential quality defects.
+- Combine validation results into an overall quality assessment.
+- Evaluate system performance quantitatively against a simple baseline.
+
+## 3. AI Technique and Methodology
+
+PhishLab implements a **hybrid validation approach** consisting of rule-based validation and Large Language Model (LLM)-based semantic evaluation.
+
+### 3.1 Exercise Generation
+
+The system generates fictional phishing-awareness exercises using Google's Gemini model. It also provides a Mock Mode containing predefined examples for testing without making a Gemini generation request.
+
+Each generated exercise contains:
+
+- Exercise ID
+- Email subject
+- Sender
+- Email body
+- Assigned classification (Phishing or Legitimate)
+- Supporting evidence
+- Explanation
+- Learning objective
+
+### 3.2 Rule-Based Validation
+
+The rule-based validator performs deterministic checks to identify structural issues, including:
+
+- Missing required fields.
+- Invalid classification labels.
+- Missing supporting evidence.
+
+These checks provide a consistent first stage of validation.
+
+### 3.3 LLM-as-a-Judge
+
+The second stage uses Google Gemini as an LLM-based semantic judge.
+
+The model evaluates the exercise content, assigned classification, evidence, explanation and learning objective to identify semantic quality defects that may not be captured by structural checks.
+
+The judge evaluates five defect categories:
+
+| Defect Category | Description |
+|---|---|
+| Unsupported Label | The assigned classification is not adequately supported by the email content and evidence. |
+| Ambiguous Scenario | The scenario does not provide sufficient information for a clear classification. |
+| Missing Evidence | Supporting evidence required to justify the classification is absent. |
+| Contradictory Explanation | The explanation conflicts with the email content, available evidence or assigned classification. |
+| Objective Mismatch | The learning objective does not align with the skill or behaviour tested by the exercise. |
+
+### 3.4 Combined Validation
+
+The combined validator merges the rule-based and LLM-based findings and produces one of three outcomes:
 
 - **PASS:** No quality defects were identified.
 - **FLAG:** One or more quality defects were detected.
-- **INCOMPLETE:** Semantic validation could not be completed.
+- **INCOMPLETE:** Semantic validation could not be completed and no rule-based defect was sufficient to produce a FLAG result.
 
-## Key Features
+### 3.5 Validation Pipeline
 
-- Generate fictional phishing-awareness exercises using Google Gemini.
-- Generate sample exercises using a local Mock mode.
-- Perform rule-based structural validation.
-- Use Gemini as an LLM-based semantic judge.
-- Identify and explain potential quality defects.
-- Display validation reports through an interactive Streamlit interface.
-- Evaluate validation performance using a synthetic development dataset.
-- Compare PhishLab against a simple accept-all baseline.
+```text
+Exercise Generation
+        |
+        v
+Rule-Based Validation
+        |
+        v
+LLM-as-a-Judge
+        |
+        v
+Combined Validation
+        |
+        v
+PASS / FLAG / INCOMPLETE
+        |
+        v
+Evaluation and Reporting
+```
 
-## Quality Defects
-
-PhishLab evaluates the following five quality defect categories:
-
-| Defect | Description |
-|---|---|
-| Unsupported Label | The assigned Phishing or Legitimate label is not adequately supported by the email content. |
-| Ambiguous Scenario | The scenario does not provide sufficient information for a clear classification. |
-| Missing Evidence | The exercise does not provide supporting evidence for its classification. |
-| Contradictory Explanation | The explanation refers to details or evidence that are not present in the email. |
-| Objective Mismatch | The learning objective does not match the skill or behaviour tested by the exercise. |
-
-The rule-based validator checks structural requirements and evidence availability. The LLM-as-a-Judge component evaluates semantic consistency and the relationship between the exercise content, classification, explanation, and learning objective.
-
-## System Architecture
-
-The project follows a modular architecture:
-
-1. **Exercise Generator:** Generates fictional exercises using Gemini or predefined mock examples.
-2. **Rule-Based Validator:** Checks required fields, classification values, and supporting evidence.
-3. **LLM-as-a-Judge:** Evaluates semantic quality and identifies potential defects.
-4. **Combined Validator:** Merges the results and determines the final validation status.
-5. **Evaluation Module:** Compares detected defects against the dataset's reference annotations.
-6. **Streamlit Interface:** Provides exercise generation, validation, and evaluation dashboards.
-
-## Technologies Used
-
-- Python
-- Google Gemini API
-- Google GenAI SDK
-- Streamlit
-- Pandas
-- Scikit-learn
-- Matplotlib
-- Python-dotenv
-
-## Dataset
+## 4. Dataset and Development Environment
 
 PhishLab uses a self-developed synthetic development dataset containing **200 fictional phishing-awareness exercises**.
 
-The dataset consists of:
+The dataset was generated using predefined templates and controlled defect injection rather than collected from real-world email accounts.
 
-- 100 exercises designated as valid.
-- 100 exercises containing one or more injected quality defects.
+### 4.1 Dataset Composition
 
-The defective examples cover unsupported labels, ambiguous scenarios, missing evidence, contradictory explanations, and learning-objective mismatches.
-
-The dataset is generated using predefined templates and controlled defect injection. Its reference annotations are development labels and have not been independently established through a formal human-review process. Consequently, the reported evaluation results should be interpreted as preliminary results on a synthetic dataset rather than validated performance on real-world or independently human-annotated data.
-
-## Evaluation
-
-PhishLab is evaluated against a simple baseline that accepts every generated exercise without performing validation.
-
-The current evaluation on the 200-example synthetic development dataset produced the following results:
-
-| Metric | PhishLab |
+| Category | Number of Exercises |
 |---|---:|
-| True Positives | 115 |
-| False Positives | 47 |
-| False Negatives | 5 |
-| Precision | 0.710 |
-| Recall | 0.958 |
-| F1-score | 0.816 |
-| False Rejection Rate | 0% |
+| Valid exercises | 100 |
+| Defective exercises | 100 |
+| **Total** | **200** |
 
-The accept-all baseline accepted all 200 exercises without identifying any defects.
+The defective exercises cover five quality defect categories:
 
-These results demonstrate the system's behaviour on the current synthetic development dataset. They should not be interpreted as evidence of generalisation to real-world phishing-awareness material.
+1. Unsupported Label
+2. Ambiguous Scenario
+3. Missing Evidence
+4. Contradictory Explanation
+5. Objective Mismatch
 
-## Installation and Setup
+### 4.2 Reference Annotations
+
+The dataset includes reference defect annotations used to evaluate the system.
+
+During development, the team reviewed and revised selected annotations to improve consistency with the agreed defect definitions. The resulting annotations are team-adjudicated development labels, not independently validated ground truth.
+
+Consequently, the evaluation results should be interpreted as preliminary findings on a synthetic development dataset. They do not establish performance on real-world or independently annotated phishing-awareness material.
+
+### 4.3 Data Source and Licensing
+
+The dataset was developed specifically for this academic project. It does not represent a third-party real-world email dataset.
+
+The examples are fictional and generated through predefined templates and controlled defect injection.
+
+## 5. System Architecture
+
+PhishLab follows a modular architecture:
+
+| Component | Responsibility |
+|---|---|
+| Exercise Generator | Generates fictional exercises using Gemini or predefined Mock examples. |
+| Rule-Based Validator | Checks required fields, classification values and supporting evidence. |
+| LLM-as-a-Judge | Evaluates semantic quality and identifies potential defects. |
+| Combined Validator | Merges validation findings and determines the final status. |
+| Evaluation Module | Compares detected defects against reference annotations. |
+| Streamlit Interface | Provides exercise generation, validation and evaluation dashboards. |
+
+## 6. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Google Gemini API | Exercise generation and semantic evaluation |
+| Google GenAI SDK | Gemini API integration |
+| Streamlit | Interactive web application |
+| Pandas | Data processing and analysis |
+| Scikit-learn | Evaluation metric support |
+| Matplotlib | Data visualisation |
+| Python-dotenv | Environment variable management |
+
+## 7. Installation and Setup
 
 ### Prerequisites
 
-- Python 3.10 or later
-- Git
-- A Google Gemini API key for Gemini-powered functionality
+- Python 3.10 or later.
+- Git.
+- A Google Gemini API key for Gemini-powered functionality.
 
-### 1. Clone the repository
+### Step 1: Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/nt-77/PhishLab.git
 cd PhishLab
 ```
 
-### 2. Create a virtual environment
+### Step 2: Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-Activate it on Windows PowerShell:
+Activate the environment on Windows PowerShell:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 3. Install dependencies
+### Step 3: Install Dependencies
 
 ```bash
-python -m pip install -r requirements.txt
+python -m pip install --upgrade pip
+pip install -r requirements.txt
 ```
 
-### 4. Configure the Gemini API key
+### Step 4: Configure the Gemini API Key
 
 Create a `.env` file in the project root directory:
 
@@ -140,30 +221,149 @@ GEMINI_API_KEY=your_api_key_here
 
 Replace the example value with your own Gemini API key.
 
-**Important:** Never upload your `.env` file or expose your API key in the public repository.
+**Security Notice:** Never upload the `.env` file or expose your API key in the public repository. The `.env` file is excluded through `.gitignore`.
 
-### 5. Run the application
+### Step 5: Run the Application
 
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 The application will open in your browser.
 
-## Running in Mock Mode
+## 8. How to Use PhishLab
 
-PhishLab includes a Mock mode that generates predefined exercises without making a Gemini generation API request.
+The Streamlit application provides the following sections:
 
-Select Mock mode in the application to explore exercise generation without using Gemini for generation. Semantic validation still requires Gemini in the current implementation.
+### 8.1 Overview
 
-## Project Structure
+Provides an introduction to PhishLab, its validation workflow and headline evaluation metrics.
+
+### 8.2 Exercise Generator
+
+- Select Gemini Mode or Mock Mode.
+- Generate a fictional phishing-awareness exercise.
+- Review the generated subject, sender, email body, classification, evidence, explanation and learning objective.
+
+### 8.3 Validation
+
+- Run the combined validation process.
+- View rule-based validation results.
+- View LLM validation status.
+- Review the final PASS, FLAG or INCOMPLETE outcome.
+- Examine detected defects and their explanations.
+
+**Note:** Mock Mode avoids a Gemini generation request, but the current semantic validation stage still requires Gemini API access.
+
+### 8.4 Evaluation Analytics
+
+View the overall evaluation metrics, defect-level performance, baseline comparison and evaluation statistics.
+
+### 8.5 Dataset and Methodology
+
+Review the dataset composition, defect categories, reference annotation approach and evaluation methodology.
+
+## 9. Evaluation and Results
+
+PhishLab was evaluated using the 200-exercise synthetic development dataset.
+
+The system's performance was compared against a simple **accept-all baseline**, which accepts every exercise without performing validation.
+
+### 9.1 Evaluation Metrics
+
+The following metrics were used:
+
+- **Precision:** Proportion of predicted defect assignments that match the reference annotations.
+- **Recall:** Proportion of reference defect assignments identified by the system.
+- **F1-score:** Harmonic mean of precision and recall.
+- **False Rejection Rate:** Proportion of valid exercises incorrectly flagged.
+
+### 9.2 Overall Results
+
+| Metric | PhishLab | Accept-All Baseline |
+|---|---:|---:|
+| Exercises Evaluated | 200 | 200 |
+| True Positives | 143 | 0 |
+| False Positives | 32 | 0 |
+| False Negatives | 17 | 160 |
+| Precision | 0.817 | 0.000 |
+| Recall | 0.894 | 0.000 |
+| F1-score | 0.854 | 0.000 |
+| False Rejection Rate | 0% | 0% |
+
+The baseline accepts all exercises without identifying defects. Its precision, recall and F1-score are zero under the evaluation convention used in this project.
+
+### 9.3 Defect-Level Results
+
+| Defect Category | Precision | Recall | F1-score |
+|---|---:|---:|---:|
+| Unsupported Label | 0.889 | 1.000 | 0.941 |
+| Ambiguous Scenario | 0.741 | 1.000 | 0.851 |
+| Missing Evidence | 1.000 | 1.000 | 1.000 |
+| Contradictory Explanation | 0.667 | 1.000 | 0.800 |
+| Objective Mismatch | 1.000 | 0.575 | 0.730 |
+
+### 9.4 Interpretation
+
+PhishLab achieved an overall F1-score of **0.854**, with a precision of **0.817** and recall of **0.894**.
+
+The results indicate that the system identified a substantial proportion of the reference defect assignments. Performance varied across defect categories, with Objective Mismatch showing the lowest recall.
+
+These results demonstrate the behaviour of the current hybrid validation approach on the project's synthetic development dataset. They should not be interpreted as evidence of generalisation to real-world phishing-awareness material.
+
+## 10. Analysis, Limitations and Future Work
+
+### 10.1 Successes
+
+- Successfully implemented a hybrid rule-based and LLM-based validation pipeline.
+- Combined structural checks with semantic evaluation.
+- Identified multiple categories of quality defects.
+- Developed a synthetic dataset containing valid and defective examples.
+- Evaluated performance using quantitative metrics and a simple baseline.
+- Deployed an interactive Streamlit application.
+
+### 10.2 Limitations
+
+- The dataset is synthetic and generated using predefined templates.
+- Reference annotations are team-adjudicated rather than independently validated.
+- LLM-based semantic judgments may produce false positives and false negatives.
+- Gemini API availability and usage quotas may affect validation.
+- The system evaluates educational exercise quality, not the authenticity or maliciousness of real-world emails.
+- Results on the current dataset may not generalise to other datasets or language models.
+
+### 10.3 Future Improvements
+
+Potential improvements include:
+
+- Expanding the dataset with more diverse scenarios.
+- Obtaining independent expert review of reference annotations.
+- Improving semantic evaluation prompts and consistency.
+- Evaluating additional language models.
+- Exploring more advanced evaluation and confidence-scoring methods.
+- Testing the system on independently developed educational datasets.
+
+## 11. Team Contributions
+
+PhishLab was developed collaboratively by:
+
+- Amal Kousar
+- Nisma Tausif
+- Hureen Shahid
+
+Individual contributions will be documented following final team agreement.
+
+All team members are expected to understand the complete project, including its methodology, implementation, evaluation and limitations.
+
+## 12. Project Structure
 
 ```text
 PhishLab/
 │
 ├── dataset/
+│   ├── create_reviewed_dataset.py
 │   ├── dataset_generator.py
 │   ├── development_dataset.json
+│   ├── human_reviewed_dataset.json
 │   └── verify_dataset.py
 │
 ├── evaluation/
@@ -172,52 +372,77 @@ PhishLab/
 │   │   ├── failed_exercises.json
 │   │   ├── metrics.json
 │   │   └── validation_reports.json
+│   │
+│   ├── __init__.py
 │   ├── compare_baseline.py
+│   ├── compare_revised_baseline.py
 │   ├── evaluate.py
-│   └── test_evaluation.py
+│   ├── review_cases.py
+│   ├── test_evaluation.py
+│   └── test_revised_evaluation.py
 │
 ├── generator/
+│   ├── __init__.py
 │   ├── generate.py
 │   └── mock_data.py
 │
-├── prompts/
-│
 ├── validator/
-│   ├── validate.py
+│   ├── __init__.py
+│   ├── full_validator.py
 │   ├── llm_judge.py
-│   └── full_validator.py
+│   └── validate.py
 │
-├── app.py
-├── requirements.txt
+├── .gitignore
+├── LICENSE
 ├── README.md
-└── .gitignore
+├── app.py
+├── check_models.py
+├── requirements.txt
+├── test_full_validator.py
+├── test_gemini.py
+├── test_llm_judge.py
+├── test_mock.py
+├── test_setup.py
+└── test_validator.py
 ```
 
-## Team
+## 13. References and Acknowledgements
 
-Developed as a Generative AI semester project by:
+### Research
 
-- Amal Kousar
-- Nisma Tausif
-- Hureen Shahid
+1. Zheng, L., et al. (2023). *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena*. Advances in Neural Information Processing Systems (NeurIPS 2023).  
+   https://proceedings.neurips.cc/paper_files/paper/2023/file/91f18a1287b398d378ef22505bf41832-Paper-Datasets_and_Benchmarks.pdf
 
-## Project Links
+### Technical Documentation
 
-- **GitHub Repository:** To be added.
-- **Project Demonstration Video:** To be added.
+2. Google. *Google Gen AI SDK Documentation*.  
+   https://googleapis.github.io/python-genai/
 
-## Limitations and Future Work
+3. Streamlit. *Streamlit Documentation*.  
+   https://docs.streamlit.io/
 
-- The current development dataset is synthetic and template-generated.
-- Reference annotations have not yet undergone independent human validation.
-- LLM-based semantic judgments may produce false positives or false negatives.
-- Gemini API availability and free-tier quotas can affect validation.
-- Further evaluation using independently reviewed datasets would improve the reliability of the findings.
+4. pandas. *pandas Documentation*.  
+   https://pandas.pydata.org/docs/
 
-Potential future improvements include human-reviewed annotations, additional quality checks, improved semantic evaluation, and testing across different language models.
+5. Scikit-learn. *Scikit-learn Documentation*.  
+   https://scikit-learn.org/stable/documentation
 
-## Copyright
+6. Matplotlib. *Matplotlib Documentation*.  
+   https://matplotlib.org/stable/
 
-Copyright (c) 2026 Amal Kousar, Nisma Tausif, and Hureen Shahid.
+The dataset, validation workflow, evaluation scripts and application were developed as part of this academic project. External libraries and services are acknowledged above.
 
-This repository is publicly available for academic review and reference. No permission is granted to copy, modify, redistribute, or commercially use the source code without prior written permission from the authors.
+## 14. Licence
+
+This project is made publicly available for academic evaluation and reference.
+
+The source code and project materials are protected by a custom **All Rights Reserved** licence. Copying, modifying, redistributing or commercially using the project requires prior written permission from all copyright holders.
+
+See the [LICENSE](LICENSE) file for the complete terms.
+
+---
+
+**Course:** Generative AI Semester Project  
+**Instructor:** Dr. Sohail Iqbal  
+**Institution:** National University of Sciences and Technology (NUST)  
+**Submission Date:** 15 December 2026
