@@ -17,7 +17,7 @@ PhishLab aims to improve the consistency, accuracy and educational value of AI-g
 
 ## 1. Problem Statement
 
-Generative AI can significantly reduce the time and effort required to create phishing-awareness training material. However, AI-generated exercises may contain inaccurate classifications, ambiguous scenarios, unsupported evidence, contradictory explanations, or learning objectives that do not align with the content.
+Generative AI can significantly reduce the time and effort required to create phishing-awareness training material. However, AI-generated exercises may contain inaccurate classifications, ambiguous scenarios, missing evidence, contradictory explanations, or learning objectives that do not align with the content.
 
 These quality issues can reduce the educational value of training exercises and potentially teach learners incorrect security practices.
 
@@ -76,15 +76,16 @@ The second stage uses Google Gemini as an LLM-based semantic judge.
 
 The model evaluates the exercise content, assigned classification, evidence, explanation and learning objective to identify semantic quality defects that may not be captured by structural checks.
 
-The judge evaluates five defect categories:
+The LLM judge evaluates four semantic defect categories:
 
 | Defect Category | Description |
 |---|---|
 | Unsupported Label | The assigned classification is not adequately supported by the email content and evidence. |
 | Ambiguous Scenario | The scenario does not provide sufficient information for a clear classification. |
-| Missing Evidence | Supporting evidence required to justify the classification is absent. |
 | Contradictory Explanation | The explanation conflicts with the email content, available evidence or assigned classification. |
 | Objective Mismatch | The learning objective does not align with the skill or behaviour tested by the exercise. |
+
+**Note:** Missing Evidence is the fifth overall defect category and is checked by the rule-based validator. The combined system therefore evaluates five defect categories.
 
 ### 3.4 Combined Validation
 
@@ -171,11 +172,17 @@ PhishLab follows a modular architecture:
 | Python | Core programming language |
 | Google Gemini API | Exercise generation and semantic evaluation |
 | Google GenAI SDK | Gemini API integration |
-| Streamlit | Interactive web application |
-| Pandas | Data processing and analysis |
-| Scikit-learn | Evaluation metric support |
-| Matplotlib | Data visualisation |
-| Python-dotenv | Environment variable management |
+| Streamlit | Interactive web application and user interface |
+| Pandas | DataFrame creation and presentation of evaluation results |
+| python-dotenv | Loading environment variables and API credentials |
+
+### Official Documentation
+
+- [Python Documentation](https://docs.python.org/3/)
+- [Google Gen AI SDK Documentation](https://googleapis.github.io/python-genai/)
+- [Streamlit Documentation](https://docs.streamlit.io/)
+- [Pandas Documentation](https://pandas.pydata.org/docs/)
+- [python-dotenv Documentation](https://pypi.org/project/python-dotenv/)
 
 ## 7. Installation and Setup
 
@@ -346,13 +353,29 @@ Potential improvements include:
 
 PhishLab was developed collaboratively by:
 
-- Amal Kousar
-- Nisma Tausif
-- Hureen Shahid
+### Amal Kousar — Dataset and Rule-Based Validation
 
-Individual contributions will be documented following final team agreement.
+- Synthetic dataset development and defect-injection templates.
+- Preparation and review of reference annotations.
+- Implementation of the rule-based validator.
+- Documentation of dataset structure and defect categories.
 
-All team members are expected to understand the complete project, including its methodology, implementation, evaluation and limitations.
+### Nisma Tausif — AI Generation and Semantic Validation
+
+- Gemini integration and fictional exercise generation.
+- Implementation of the LLM-as-a-Judge evaluator.
+- Definition of semantic evaluation criteria and defect categories.
+- Integration of rule-based and LLM-based validation.
+- API integration and error handling.
+
+### Hureen Shahid — Application and Evaluation
+
+- Development of the Streamlit user interface.
+- Implementation of the evaluation pipeline and performance metrics.
+- Baseline comparison and results analysis.
+- Application integration, testing and deployment.
+
+All team members collaborated on project planning, testing, analysis and final documentation. Each member is expected to understand the complete project, including its methodology, implementation, evaluation and limitations.
 
 ## 12. Project Structure
 
@@ -424,11 +447,11 @@ PhishLab/
 4. pandas. *pandas Documentation*.  
    https://pandas.pydata.org/docs/
 
-5. Scikit-learn. *Scikit-learn Documentation*.  
-   https://scikit-learn.org/stable/documentation
+5. Python Software Foundation. *Python Documentation*.  
+   https://docs.python.org/3/
 
-6. Matplotlib. *Matplotlib Documentation*.  
-   https://matplotlib.org/stable/
+6. python-dotenv. *Project Documentation*.  
+   https://pypi.org/project/python-dotenv/
 
 The dataset, validation workflow, evaluation scripts and application were developed as part of this academic project. External libraries and services are acknowledged above.
 
