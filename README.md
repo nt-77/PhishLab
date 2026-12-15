@@ -13,7 +13,7 @@ PhishLab aims to improve the consistency, accuracy and educational value of AI-g
 
 - **GitHub Repository:** https://github.com/nt-77/PhishLab
 - **Live Application:** https://phishlab.streamlit.app/
-- **YouTube Demonstration:** To be added after publication.
+- **YouTube Demonstration:** https://youtu.be/lVsgLcEykTA
 
 ## 1. Problem Statement
 
